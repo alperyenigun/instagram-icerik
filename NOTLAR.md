@@ -5,7 +5,7 @@
 - Paylaşım artık Windsor.ai bağlantısı üzerinden, bulutta çalışan zamanlanmış görevle yapılıyor. Mac'in açık olması gerekmiyor.
 
 ## Günlük Instagram (zamanlanmış görev: "Günlük Instagram Reels (bulut)")
-- İki günde bir (ayın çift günleri), 18:47 civarı (İstanbul; akşam yoğun saat). O gün yalnızca bir paylaşım.
+- İki günde bir (ayın 1-29 arası tek günleri), 18:47 civarı (İstanbul; akşam yoğun saat). O gün yalnızca bir paylaşım.
 - Önce `bekleyenler.json` içindeki hazır videolar sırayla paylaşılır (10–15 Aralık: horlama, bademcik sonrası beslenme, dil kökü sonrası beslenme, burun ödemi, uyku apnesi ve trafik riski, kepçe kulak).
 - Liste bitince haftalık plana göre yeni içerik yazılır, denetlenir, `bulut.py uret` ile video üretilir ve paylaşılır.
 - Haftalık plan: Pzt rinoplasti · Sal uyku apnesi · Çar kulak · Per rinoplasti · Cum horlama · Cmt bademcik/geniz eti · Paz robotik dil kökü.
