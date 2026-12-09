@@ -1,0 +1,116 @@
+#!/usr/bin/env python3
+"""
+Bulut sürümü: günlük Instagram Reels'ini üretir. İçeriği zamanlanmış Claude görevi yazar,
+bu betik çizer, videoyu üretir ve geçmişi tutar. Paylaşım Windsor bağlantısıyla yapılır.
+
+  python3 bulut.py durum                 -> bugünün konusu, kurallar ve çizim listesi (JSON)
+  python3 bulut.py uret icerik.json      -> denetler, kartları ve videoyu videolar/<ad>/ içine üretir
+  python3 bulut.py kaydet <ad> <media_id> <link>   -> geçmişe "paylasildi" olarak ekler
+  python3 bulut.py hata <ad> "<mesaj>"   -> geçmişe "hata" olarak ekler
+"""
+import datetime as dt, json, subprocess, sys
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+import paylas as P
+import cizimler
+
+KOK = Path(__file__).resolve().parent
+VIDEOLAR = KOK / "videolar"
+SITE = "https://alperyenigun.github.io/instagram-icerik"
+TZ = ZoneInfo("Europe/Istanbul")
+
+
+def bugun():
+    return dt.datetime.now(TZ).date()
+
+
+def _ffmpeg_hazir():
+    try:
+        subprocess.run(["ffmpeg", "-version"], capture_output=True, check=True)
+        return
+    except Exception:
+        pass
+    try:
+        import imageio_ffmpeg  # noqa: F401
+    except ImportError:
+        subprocess.run([sys.executable, "-m", "pip", "install", "-q", "--break-system-packages",
+                        "imageio-ffmpeg"], check=False)
+
+
+def durum():
+    g = P.gecmis_oku()
+    tarih = bugun().isoformat()
+    paylasildi = any(k.get("tarih") == tarih and k.get("durum") == "paylasildi" for k in g)
+    kategori = P.AYAR["haftalik_plan"][P.GUNLER[bugun().weekday()]]
+    alt_konu, son = P.alt_konu_sec(kategori)
+    print(json.dumps({
+        "tarih": tarih,
+        "bugun_paylasildi": paylasildi,
+        "kategori": kategori,
+        "kategori_adi": P.KONU_ADI[kategori],
+        "alt_konu": alt_konu,
+        "son_konular": son,
+        "cizim_anahtarlari": cizimler.mevcut_aciklamalar(),
+        "yasakli_ifadeler": P.AYAR["yasakli_ifadeler"],
+        "kurallar": P.KURALLAR.strip(),
+    }, ensure_ascii=False, indent=2))
+
+
+GEREKLI = ("kapak_baslik", "kapak_alt", "kapak_gorsel", "sayfalar", "aciklama", "etiketler")
+
+
+def uret(icerik_yolu):
+    icerik = P.temizle_derin(json.loads(Path(icerik_yolu).read_text(encoding="utf-8")))
+    eksik = [k for k in GEREKLI if k not in icerik]
+    if eksik:
+        sys.exit(f"HATA: eksik alanlar: {eksik}")
+    yasak = P._yasakli(icerik)
+    if yasak:
+        sys.exit(f"HATA: yasaklı ifade: {yasak}")
+    kategori = icerik.get("kategori") or P.AYAR["haftalik_plan"][P.GUNLER[bugun().weekday()]]
+    ad = f"{bugun().isoformat()}_{kategori}"
+    klasor = VIDEOLAR / ad
+    klasor.mkdir(parents=True, exist_ok=True)
+    for eski in klasor.glob("*"):
+        eski.unlink()
+    gorseller = P.carousel_ciz(kategori, icerik, klasor, ad)
+    gorseller[0].rename(klasor / "kapak.jpg")
+    for f in gorseller[1:]:
+        f.unlink()
+    _ffmpeg_hazir()
+    P.AYAR["seslendirme"] = False
+    sure = P.video.uret(icerik, kategori, klasor / "reels.mp4", P.AYAR, P.font, P.satirla, cizimler,
+                        P.KONU_ADI[kategori])
+    aciklama = P.aciklama_olustur(icerik)
+    (klasor / "aciklama.txt").write_text(aciklama, encoding="utf-8")
+    (klasor / "icerik.json").write_text(json.dumps(icerik, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(json.dumps({
+        "ad": ad, "kategori": kategori, "sure_sn": round(sure),
+        "video_url": f"{SITE}/videolar/{ad}/reels.mp4",
+        "kapak_url": f"{SITE}/videolar/{ad}/kapak.jpg",
+        "aciklama_dosyasi": str(klasor / "aciklama.txt"),
+        "boyut_mb": round((klasor / "reels.mp4").stat().st_size / 1e6, 1),
+    }, ensure_ascii=False, indent=2))
+
+
+def _kayit(ad, **ek):
+    klasor = VIDEOLAR / ad
+    icerik = json.loads((klasor / "icerik.json").read_text(encoding="utf-8")) if (klasor / "icerik.json").exists() else {}
+    kategori = ad.split("_", 1)[1]
+    P.gecmis_yaz(dict(tarih=ad[:10], kategori=kategori, alt_konu=icerik.get("alt_konu", ""),
+                      baslik=icerik.get("kapak_baslik", ""), klasor=ad, kaynak="bulut", **ek))
+
+
+if __name__ == "__main__":
+    k = sys.argv[1:] or ["durum"]
+    if k[0] == "durum":
+        durum()
+    elif k[0] == "uret":
+        uret(k[1])
+    elif k[0] == "kaydet":
+        _kayit(k[1], durum="paylasildi", media_id=k[2], link=k[3] if len(k) > 3 else "")
+    elif k[0] == "hata":
+        _kayit(k[1], durum="hata", hata=k[2])
+    else:
+        sys.exit(__doc__)

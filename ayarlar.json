@@ -1,0 +1,177 @@
+{
+  "paylasim_saati": "11:30",
+  "hesap_adi": "@dr.alperyenigun",
+  "imza": "Prof. Dr. Alper Yenigün · Kulak Burun Boğaz",
+  "claude_model": "claude-sonnet-5-5",
+  "graph_api_surumu": "v26.0",
+  "gorsel_barindirma": "facebook_sayfasi",
+  "ai_etiketi": true,
+  "haftalik_plan": {
+    "pazartesi": "rinoplasti",
+    "sali": "uyku_apnesi",
+    "carsamba": "kulak",
+    "persembe": "rinoplasti",
+    "cuma": "horlama",
+    "cumartesi": "bademcik_genizeti",
+    "pazar": "robotik_dil_koku"
+  },
+  "konular": {
+    "rinoplasti": [
+      "Burun estetiği ile fonksiyonel burun ameliyatı farkı",
+      "Rinoplasti sonrası ilk hafta nelere dikkat edilmeli",
+      "Burun ödemi ne kadar sürer, nasıl azalır",
+      "Revizyon rinoplasti: ne zaman gündeme gelir",
+      "Eğri burun ve burun kemiği eğriliği",
+      "Septum deviasyonu ve nefes alma",
+      "Burun ameliyatında yaş sınırı var mı",
+      "Rinoplasti öncesi doğru beklenti",
+      "Burun ucu estetiği nedir",
+      "Rinoplasti sonrası spor ve gözlük kullanımı",
+      "Konka (burun eti) büyümesi ve tıkanıklık",
+      "Burun ameliyatı sonrası güneş ve sigara",
+      "Etnik özellikleri koruyan doğal burun",
+      "Burun kırığı sonrası ne yapılmalı"
+    ],
+    "uyku_apnesi": [
+      "Uyku apnesi nedir, belirtileri nelerdir",
+      "Uyku testi (polisomnografi) nasıl yapılır",
+      "Uyku apnesi ve kalp-damar sağlığı",
+      "Uyku apnesi ve gündüz uykululuk, trafik riski",
+      "CPAP cihazı ne işe yarar",
+      "Uyku apnesinde cerrahi seçenekler",
+      "Dil kökü ve uyku apnesi",
+      "Çocuklarda uyku apnesi ve geniz eti",
+      "Kilo ve uyku apnesi ilişkisi",
+      "Uyku apnesi ve tansiyon",
+      "Uyku apnesinde yatış pozisyonunun etkisi",
+      "Kadınlarda uyku apnesi"
+    ],
+    "horlama": [
+      "Horlama neden olur",
+      "Her horlama zararsız mı",
+      "Horlamayı artıran alışkanlıklar: alkol, sigara, geç yemek",
+      "Burun tıkanıklığı ve horlama",
+      "Horlama tedavisinde güncel yöntemler",
+      "Yumuşak damak ve küçük dil kaynaklı horlama",
+      "Çocuklarda horlama ne zaman önemlidir",
+      "Horlayan eşin uykusu: ailece uyku sağlığı",
+      "Horlama bantları ve spreyler işe yarar mı",
+      "Horlama ile uyku apnesi arasındaki fark"
+    ],
+    "kulak": [
+      "Kulak zarı delinmesi ve onarımı (timpanoplasti)",
+      "Orta kulak iltihabı ne zaman ameliyat gerektirir",
+      "Kulak akıntısının nedenleri",
+      "İşitme kaybı ve kulak cerrahisi",
+      "Kolesteatom nedir",
+      "Çocuklarda kulağa tüp takılması (ventilasyon tüpü)",
+      "Kepçe kulak düzeltme (otoplasti)",
+      "Kulak çınlaması ne zaman önemlidir",
+      "Kulak ameliyatı sonrası dikkat edilecekler",
+      "Çocuklarda kulakta sıvı birikmesi (seröz otit)",
+      "Kulak kiri ve doğru kulak temizliği",
+      "Uçak yolculuğunda kulak ağrısı ve tıkanması"
+    ],
+    "bademcik_genizeti": [
+      "Bademcik ameliyatı kimlere gerekir",
+      "Geniz eti büyümesinin belirtileri",
+      "Çocuklarda ağız açık uyuma ve geniz eti",
+      "Sık tekrarlayan bademcik iltihabı",
+      "Bademcik ameliyatı sonrası beslenme",
+      "Bademcik ameliyatı sonrası kanama belirtileri",
+      "Geniz eti ve orta kulakta sıvı ilişkisi",
+      "Yetişkinlerde bademcik ameliyatı",
+      "Bademcik taşı nedir",
+      "Çocuklarda horlama, bademcik ve geniz eti",
+      "Bademcik ameliyatı sonrası iyileşme süreci",
+      "Geniz eti ameliyatı nasıl yapılır"
+    ],
+    "robotik_dil_koku": [
+      "Robotik dil kökü cerrahisi nedir",
+      "Dil kökü uyku apnesinde neden önemlidir",
+      "Uyku endoskopisi ile tıkanıklık yerinin belirlenmesi",
+      "Robotik dil kökü cerrahisi kimler için uygun olabilir",
+      "CPAP kullanamayan hastalarda cerrahi seçenekler",
+      "Dil kökü cerrahisi sonrası iyileşme süreci",
+      "Dil kökü ameliyatı sonrası beslenme",
+      "Dil kökü bademciği (lingual tonsil) büyümesi nedir",
+      "Robotik cerrahide hasta seçimi neden önemlidir",
+      "Çok seviyeli uyku apnesi cerrahisi",
+      "Robotik cerrahide ameliyat nasıl yapılır",
+      "Dil kökü cerrahisinden sonra uyku testi neden tekrarlanır"
+    ]
+  },
+  "renkler": {
+    "rinoplasti": {
+      "arka": "#F4EFEA",
+      "vurgu": "#8A5A44",
+      "yazi": "#2B2420"
+    },
+    "uyku_apnesi": {
+      "arka": "#0F2A43",
+      "vurgu": "#6FB3E0",
+      "yazi": "#F3F7FA"
+    },
+    "horlama": {
+      "arka": "#1F3B36",
+      "vurgu": "#8FD3B6",
+      "yazi": "#F2F7F5"
+    },
+    "kulak": {
+      "arka": "#1E2B3A",
+      "vurgu": "#F2B880",
+      "yazi": "#F5F1EA"
+    },
+    "bademcik_genizeti": {
+      "arka": "#F3EDF5",
+      "vurgu": "#7A4E8C",
+      "yazi": "#2A2030"
+    },
+    "robotik_dil_koku": {
+      "arka": "#163A6B",
+      "vurgu": "#F2D58A",
+      "yazi": "#F5F8FC"
+    }
+  },
+  "yasakli_ifadeler": [
+    "garanti",
+    "garantili",
+    "kesin sonuç",
+    "kesin çözüm",
+    "%100",
+    "yüzde yüz",
+    "en iyi",
+    "en başarılı",
+    "türkiye'nin en",
+    "1 numara",
+    "bir numara",
+    "fiyat",
+    "ücret",
+    "indirim",
+    "kampanya",
+    "taksit",
+    "ücretsiz muayene",
+    "ağrısız",
+    "acısız",
+    "iz kalmaz",
+    "iz bırakmaz",
+    "riski yok",
+    "risksiz",
+    "öncesi sonrası",
+    "öncesi-sonrası",
+    "mucize",
+    "hemen randevu",
+    "son fırsat",
+    "son teknoloji",
+    "en ileri teknoloji",
+    "en gelişmiş",
+    "en modern"
+  ],
+  "kurum": "Bezmialem Vakıf Üniversitesi KBB Anabilim Dalı",
+  "format": "video",
+  "ses": "Yelda",
+  "ses_hizi": 210,
+  "kapak_ms": 2500,
+  "seslendirme": false,
+  "onay_iste": false
+}
