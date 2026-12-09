@@ -1,0 +1,26 @@
+# Yeni videoları web sitesinin FTP hesabına otomatik yükler.
+# Gerekli gizli bilgiler (Settings > Secrets and variables > Actions):
+#   FTP_SUNUCU, FTP_KULLANICI, FTP_SIFRE
+name: Videoları siteye yükle
+
+on:
+  push:
+    branches: [main]
+    paths: ["videolar/**"]
+  workflow_dispatch:
+
+jobs:
+  yukle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: FTP ile yükle
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SUNUCU }}
+          username: ${{ secrets.FTP_KULLANICI }}
+          password: ${{ secrets.FTP_SIFRE }}
+          local-dir: ./videolar/
+          server-dir: ./videolar/
+          exclude: |
+            **/icerik.json
