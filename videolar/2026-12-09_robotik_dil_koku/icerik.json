@@ -1,0 +1,68 @@
+{
+  "kategori": "robotik_dil_koku",
+  "alt_konu": "Robotik dil kökü cerrahisi nedir",
+  "kapak_baslik": "Robotik dil kökü cerrahisi nedir?",
+  "kapak_alt": "Uyku apnesinde tıkanıklık dil kökündeyse bir seçenek olabilir",
+  "kapak_gorsel": "robot_kollari",
+  "sayfalar": [
+    {
+      "baslik": "Dil kökü nerede, ne yapar?",
+      "maddeler": [
+        "Dil kökü, dilin boğaza doğru uzanan arka kısmıdır",
+        "Uykuda gevşeyip geriye kayarak hava yolunu daraltabilir",
+        "Bu daralma horlama ve uyku apnesine katkıda bulunabilir"
+      ],
+      "gorsel": "dil_koku"
+    },
+    {
+      "baslik": "Robotik cerrahi nasıl yapılır?",
+      "maddeler": [
+        "Genel anestezi altında, ağız yoluyla uygulanır",
+        "Cerrah robot kollarını konsoldan yönlendirir",
+        "Dil kökünün fazla dokusu kontrollü olarak küçültülür"
+      ],
+      "gorsel": null
+    },
+    {
+      "baslik": "Kimler için uygun olabilir?",
+      "maddeler": [
+        "Orta veya ağır uyku apnesi olup cihaz kullanamayanlar",
+        "Uyku endoskopisinde tıkanıklığın dil kökünde görüldüğü kişiler",
+        "Genel sağlık durumu ameliyata uygun olanlar"
+      ],
+      "gorsel": "hava_yolu"
+    },
+    {
+      "baslik": "Ameliyat sonrası süreç",
+      "maddeler": [
+        "İlk haftalarda yutkunurken ağrı olabilir",
+        "Bir süre yumuşak ve ılık gıdalarla beslenilir",
+        "Kanama, yutma güçlüğü gibi riskler hekimle konuşulmalıdır"
+      ],
+      "gorsel": null
+    },
+    {
+      "baslik": "Ne zaman hekime başvurmalı?",
+      "maddeler": [
+        "Horlamaya nefes durmaları eşlik ediyorsa",
+        "Gündüz aşırı uykululuk ve yorgunluk varsa",
+        "Cihaz tedavisini kullanamıyor ya da tolere edemiyorsanız"
+      ],
+      "gorsel": null
+    }
+  ],
+  "aciklama": "Uyku apnesinde tıkanıklık her zaman burunda ya da damakta değildir. Bazı kişilerde sorun, dilin boğaza uzanan arka kısmı olan dil kökündedir. 😴\n\nUyku sırasında kaslar gevşer. Dil kökü büyükse ya da geriye doğru kayıyorsa hava yolu daralır. Bu durum horlamaya, nefes duraklamalarına ve gün içinde yorgunluk hissine yol açabilir.\n\nRobotik dil kökü cerrahisi, bu bölgedeki fazla dokunun ağız yoluyla küçültüldüğü bir yöntemdir. Ameliyat genel anestezi altında yapılır. Cerrah, robot kollarını bir konsoldan yönlendirir; robotun kamerası dar ve derin bir bölgeyi büyütülmüş ve üç boyutlu görmeyi sağlar.\n\nKimler için uygun olabilir?\n🔹 Orta veya ağır uyku apnesi olup pozitif basınçlı cihazı kullanamayan ya da tolere edemeyenler\n🔹 Uyku endoskopisinde tıkanıklığın dil kökünde olduğu gösterilen kişiler\n🔹 Genel sağlık durumu ameliyata uygun olanlar\n\nAmeliyattan önce tıkanıklığın yeri doğru belirlenmelidir. Bunun için muayene, uyku testi ve uyku endoskopisi birlikte değerlendirilir. Bazı hastalarda burun ya da damak gibi diğer bölgelere de aynı anda müdahale gerekebilir.\n\nAmeliyat sonrası ilk haftalarda yutkunurken ağrı olabilir ve bir süre yumuşak, ılık gıdalarla beslenilir. Kanama, yutma güçlüğü ve tat değişikliği gibi riskler vardır; sonuçlar kişiden kişiye değişir. İyileşme sonrası uyku testinin tekrarlanması önerilir.\n\nHangi tedavinin size uygun olduğuna muayene ve testlerden sonra hekiminizle birlikte karar verilir.",
+  "etiketler": [
+    "#RobotikCerrahi",
+    "#DilKökü",
+    "#UykuApnesi",
+    "#Horlama",
+    "#UykuEndoskopisi",
+    "#UykuSağlığı",
+    "#KulakBurunBoğaz",
+    "#KBB",
+    "#SağlıklıUyku",
+    "#Apne",
+    "#Sağlık"
+  ]
+}
