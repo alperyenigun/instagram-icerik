@@ -1,0 +1,26 @@
+# Proje notları — 9 Aralık 2026
+
+## Neden buluta taşındı
+- Mac'teki `insta-otomatik` programı Meta geliştirici hesabı engeli ("API access blocked") nedeniyle 4 Aralık'tan beri paylaşım yapamıyordu; 6 video onay bekliyordu.
+- Paylaşım artık Windsor.ai bağlantısı üzerinden, bulutta çalışan zamanlanmış görevle yapılıyor. Mac'in açık olması gerekmiyor.
+
+## Günlük Instagram (zamanlanmış görev: "Günlük Instagram Reels (bulut)")
+- Her gün 11:23 (İstanbul). Günde yalnızca bir paylaşım.
+- Önce `bekleyenler.json` içindeki hazır videolar sırayla paylaşılır (10–15 Aralık: horlama, bademcik sonrası beslenme, dil kökü sonrası beslenme, burun ödemi, uyku apnesi ve trafik riski, kepçe kulak).
+- Liste bitince haftalık plana göre yeni içerik yazılır, denetlenir, `bulut.py uret` ile video üretilir ve paylaşılır.
+- Haftalık plan: Pzt rinoplasti · Sal uyku apnesi · Çar kulak · Per rinoplasti · Cum horlama · Cmt bademcik/geniz eti · Paz robotik dil kökü.
+- İlk bulut paylaşımı onaya gelir; sonrakiler onaysız, her seferinde bildirim gönderilir.
+- Instagram "yapay zekâ bilgisi" etiketi açık.
+
+## Google İşletme Profili (zamanlanmış görev: "Google profil gönderisi (3 günde bir)")
+- Üç günde bir 08:47. Instagram'daki en yeni uygun videodan kısa metin + kapak karesi + Instagram'a giden düğme, onaysız.
+- Profilde yapılanlar: birincil kategori "Kulak Burun Boğaz Uzmanı" (ek: Üniversite hastanesi), 5 hizmet, Instagram bağlantısı, adres ve harita iğnesi düzeltmesi (Google onayında), logo fotoğrafı.
+
+## Altyapı
+- GitHub: `alperyenigun/instagram-icerik` (herkese açık). Videolar GitHub Pages ile `https://alperyenigun.github.io/instagram-icerik/videolar/...` adresinden sunuluyor; Instagram videoyu buradan alıyor.
+- FTP: `.github/workflows/ftp-yukle.yml` her yeni videoyu SEHASOFT'un deneme FTP hesabına (`videolar/`) otomatik yüklüyor. Bilgiler GitHub Secrets'ta: FTP_SUNUCU, FTP_KULLANICI, FTP_SIFRE. İlk yükleme 9 Aralık'ta başarılı.
+- SEHASOFT, alperyenigun.com.tr sitesini bu klasördeki videoları gösterecek şekilde yenileyecek. Gerçek sunucuya geçerken FTP şifresi değiştirilip FTP_SIFRE güncellenecek.
+
+## Açık işler
+- Windsor deneme süresi bitmeden: ücretsiz tek kaynak Instagram'a ayrılacak; Google paylaşımları için Google Business Profile API başvurusu yapılıp Mac/bulut tarafına taşınacak (ya da ~19 $/ay plan).
+- İlk bulut gönderisi başarıyla çıkınca Mac'teki günlük launchd görevi kapatılacak (çift gönderi olmasın).
