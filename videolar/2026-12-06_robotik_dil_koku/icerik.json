@@ -1,0 +1,87 @@
+{
+  "kapak_baslik": "Dil kökü ameliyatı sonrası ne yenir?",
+  "kapak_alt": "Ameliyat sonrası beslenmede genel bilgiler ve dikkat edilecekler",
+  "kapak_gorsel": "robot_kollari",
+  "kapak_anlatim": "Dil kökü ameliyatından sonra ne yiyip içeceğinizi merak ediyor musunuz?",
+  "sayfalar": [
+    {
+      "baslik": "Dil kökü ameliyatı nedir?",
+      "maddeler": [
+        "Dilin arka bölümündeki dokuya yönelik planlanan bir cerrahi seçenektir",
+        "Dil kökü, uykuda hava yolunu arkadan daraltabilir",
+        "Robotik yöntemde bölgeye ağız yoluyla, büyütülmüş görüntüyle ulaşılır"
+      ],
+      "gorsel": "dil_koku",
+      "anlatim": "Önce konuyu tanıyalım: dil kökü ameliyatı, uykuda hava yolunu daraltan dil arkası dokusuna yönelik bir cerrahi seçenek."
+    },
+    {
+      "baslik": "Kime ve nasıl karar verilir?",
+      "maddeler": [
+        "En sık uyku apnesi değerlendirmesinde gündeme gelir",
+        "Uyku testi ve KBB muayenesiyle daralma bölgeleri belirlenir",
+        "Cihaz ve ağız içi aparey gibi seçenekler de birlikte değerlendirilir"
+      ],
+      "gorsel": "robot_kollari",
+      "anlatim": "Ameliyat herkes için gerekli değil. Karar, uyku testi ve muayene sonuçlarına göre, diğer seçenekler de düşünülerek verilir."
+    },
+    {
+      "baslik": "Beslenme neden önemli?",
+      "maddeler": [
+        "Ameliyat bölgesi yutma yolunun hemen yanındadır",
+        "İlk günlerde yutkunurken rahatsızlık hissedilebilir",
+        "Yeterli sıvı ve dengeli beslenme iyileşmeyi destekler",
+        "Hekim ekibinin verdiği beslenme planı kişiye göre değişebilir"
+      ],
+      "gorsel": null,
+      "anlatim": "Peki beslenme neden bu kadar önemli? Çünkü ameliyat bölgesi yutma yoluna yakın ve iyileşirken doğru beslenmek sürece destek olur."
+    },
+    {
+      "baslik": "Beslenme genelde nasıl ilerler?",
+      "maddeler": [
+        "Önce sıvı ve püre kıvamında gıdalar tercih edilir",
+        "Sonra yumuşak gıdalara kademeli geçilir",
+        "Normal diyete dönüş hekimin onayıyla yapılır",
+        "Geçiş süresi ameliyatın kapsamına ve kişiye göre değişir"
+      ],
+      "gorsel": null,
+      "anlatim": "Genellikle süreç kademelidir: önce sıvı ve püre, sonra yumuşak gıdalar, hekim uygun gördükçe de normal beslenmeye dönülür."
+    },
+    {
+      "baslik": "Nelere dikkat edilmeli?",
+      "maddeler": [
+        "Çok sıcak, baharatlı ve asitli yiyecek ve içeceklerden kaçınmak",
+        "Sert, kuru ve keskin kenarlı gıdaları hekim izin verene kadar yememek",
+        "Sigara ve alkolden uzak durmak",
+        "Ağız bakımını hekimin önerdiği şekilde sürdürmek"
+      ],
+      "gorsel": null,
+      "anlatim": "Bu dönemde bölgeyi tahriş edebilecek gıdalardan uzak durmak, sigara-alkolü bırakmak ve ağız bakımına dikkat etmek önemli."
+    },
+    {
+      "baslik": "Ne zaman hekime başvurmalı?",
+      "maddeler": [
+        "Ağızdan taze kanama veya kan tükürme olduğunda",
+        "Nefes almada güçlük ya da yüksek ateş geliştiğinde",
+        "Sıvıları bile yutamıyor veya yutarken sürekli öksürüyorsanız",
+        "Ağrı, ağız kuruluğu ve halsizlik giderek artıyorsa"
+      ],
+      "gorsel": null,
+      "anlatim": "Son olarak, bu belirtilerden biri olursa beklemeyin. Kanama ya da nefes darlığında en yakın sağlık kuruluşuna ve hekiminize ulaşın."
+    }
+  ],
+  "aciklama": "Dil kökü ameliyatından sonra ne yiyip içeceğinizi merak ediyor musunuz? 🥣\n\nDil kökü ameliyatı, özellikle uyku apnesinde hava yolunu arkadan daraltan dil kökü dokusuna yönelik planlanan cerrahi seçeneklerden biridir. Robotik yöntemde bu bölgeye ağız yoluyla, büyütülmüş görüntü eşliğinde ulaşılır. Her hasta bu ameliyat için uygun değildir; karar uyku testi ve KBB muayenesinden sonra verilir.\n\nAmeliyat sonrası beslenme, iyileşme sürecinin önemli bir parçasıdır. Ameliyat bölgesi yutma yolunun hemen yanında olduğu için ilk günlerde yutkunurken rahatsızlık hissedilebilir. Yeterli sıvı almak ve dengeli beslenmek doku iyileşmesini destekler.\n\nBeslenme genellikle hekim ekibinin planına göre kademeli ilerler:\n🔹 Önce sıvı ve püre kıvamında gıdalar\n🔹 Ardından yumuşak gıdalar\n🔹 Hekimin onayıyla normal beslenmeye dönüş\nBu geçişin süresi, ameliyatın kapsamına ve kişiye göre değişir.\n\nGenel olarak dikkat edilmesi gerekenler:\n🔹 Çok sıcak, baharatlı ve asitli yiyecek ve içeceklerden kaçınmak\n🔹 Sert, kuru ve keskin kenarlı gıdaları hekim izin verene kadar yememek\n🔹 Sigara ve alkolden uzak durmak\n🔹 Ağız bakımını hekimin önerdiği şekilde sürdürmek\n\nŞu durumlarda gecikmeden hekiminize başvurmak gerekir: ağızdan taze kanama veya kan tükürme, nefes almada güçlük, yüksek ateş, sıvıları bile yutamama ya da yutarken sürekli öksürme, giderek artan ağrı, ağız kuruluğu ve halsizlik. 💙\n\nUnutmayın, her hastanın ameliyatı ve iyileşme süreci farklıdır. Bu paylaşım genel bilgilendirme amaçlıdır; kişiye özel öneri yerine geçmez. Beslenme planınız için size ameliyatı yapan hekimin yönlendirmelerini esas alın.",
+  "etiketler": [
+    "#DilKökü",
+    "#DilKökü Cerrahisi",
+    "#RobotikCerrahi",
+    "#UykuApnesi",
+    "#Horlama",
+    "#AmeliyatSonrasıBeslenme",
+    "#KulakBurunBoğaz",
+    "#KBB",
+    "#SağlıklıYaşam",
+    "#UykuSağlığı",
+    "#Beslenme",
+    "#AmeliyatSonrası"
+  ]
+}

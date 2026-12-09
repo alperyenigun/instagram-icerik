@@ -1,0 +1,86 @@
+{
+  "kapak_baslik": "Geceleri horluyor musunuz?",
+  "kapak_alt": "Horlama neden olur? Nedenlerini birlikte öğrenelim",
+  "kapak_gorsel": "uyuyan",
+  "kapak_anlatim": "Geceleri horlamanızın nedenini hiç merak ettiniz mi?",
+  "sayfalar": [
+    {
+      "baslik": "Horlama nedir?",
+      "maddeler": [
+        "Uykuda solunan havanın yumuşak dokuları titreştirmesiyle oluşan sestir.",
+        "Yumuşak damak, küçük dil, dil kökü ve geniz çevresi titreşebilir.",
+        "Toplumda sık görülür; her yaşta ortaya çıkabilir."
+      ],
+      "gorsel": null,
+      "anlatim": "Önce horlamanın ne olduğuna bakalım. Uykuda hava yolundaki dokuların titreşmesiyle oluşan bir sestir."
+    },
+    {
+      "baslik": "Horlama nasıl oluşur?",
+      "maddeler": [
+        "Uykuda boğaz ve dil kasları gevşer, hava yolu bir miktar daralır.",
+        "Dar bölgeden geçen hava hızlanır ve dokular titreşir.",
+        "Daralma ne kadar fazlaysa ses o kadar belirgin olabilir."
+      ],
+      "gorsel": "hava_yolu",
+      "anlatim": "Peki bu ses nasıl çıkıyor? Uykuda hava yolu daralıyor, hızlanan hava da dokuları titreştiriyor."
+    },
+    {
+      "baslik": "Burun kaynaklı nedenler",
+      "maddeler": [
+        "Burun ortasındaki kemik-kıkırdak eğriliği (septum deviasyonu)",
+        "Burun içi konkaların büyümesi, alerji ve sık nezle",
+        "Burun polipleri; burun tıkanınca ağızdan nefes alınır"
+      ],
+      "gorsel": "burun_tikanik",
+      "anlatim": "Nedenlerin başında burun tıkanıklığı geliyor. Burun tıkanınca ağızdan nefes alırız ve horlama artabilir."
+    },
+    {
+      "baslik": "Boğaz ve diğer nedenler",
+      "maddeler": [
+        "Bademcik ve geniz eti büyümesi, özellikle çocuklarda sık görülür.",
+        "Uzun, gevşek yumuşak damak ve geride duran dil kökü",
+        "Kilo fazlalığı, ileri yaş, sigara, alkol ve yatıştırıcı etkili ilaçlar",
+        "Sırtüstü yatmak horlamayı artırabilir."
+      ],
+      "gorsel": null,
+      "anlatim": "Burun dışında boğazdaki yapılar da rol oynar. Kilo, alkol, sigara ve sırtüstü yatmak da etkili olabilir."
+    },
+    {
+      "baslik": "Tanı ve tedavi seçenekleri",
+      "maddeler": [
+        "KBB muayenesi ile burun, damak ve boğaz yapıları değerlendirilir.",
+        "Gerekirse uyku testi ile uyku apnesi olup olmadığı araştırılır.",
+        "Tedavi nedene göre planlanır: yaşam tarzı düzenlemeleri, cihazlar, cerrahi"
+      ],
+      "gorsel": "uyku_testi",
+      "anlatim": "Tanıda muayene ve gerektiğinde uyku testi kullanılır. Tedavi de her kişide nedene göre farklı planlanır."
+    },
+    {
+      "baslik": "Ne zaman hekime başvurmalı?",
+      "maddeler": [
+        "Yakınlarınız uykuda nefes duraklamaları fark ediyorsa",
+        "Sabah dinlenmeden uyanıyor, sık baş ağrısı yaşıyorsanız",
+        "Gün içinde aşırı uyku hali ve dikkat dağınıklığı varsa",
+        "Çocuğunuz düzenli horluyor ya da ağızdan nefes alıyorsa"
+      ],
+      "gorsel": null,
+      "anlatim": "Son olarak şunu unutmayın: bu belirtilerden biri varsa, nedeni anlamak için bir hekime danışmak yararlı olur."
+    }
+  ],
+  "aciklama": "Horlama sadece rahatsız edici bir ses mi, yoksa vücudun bir uyarısı mı? 😴\n\nHorlama, uyku sırasında nefesin geçtiği üst hava yolundaki yumuşak dokuların (yumuşak damak, küçük dil, dil kökü ve geniz çevresi) titreşmesiyle ortaya çıkar. Uykuda kaslar gevşer ve hava yolu bir miktar daralır. Dar bölgeden geçen hava hızlanınca dokular titreşir ve bildiğimiz ses oluşur.\n\nNeden horlarız? Nedenler kişiden kişiye değişir:\n🔹 Burun tıkanıklığı: burun eğriliği, konka büyümesi, alerji, nezle, polip\n🔹 Bademcik ve geniz eti büyümesi (özellikle çocuklarda)\n🔹 Uzun ve gevşek yumuşak damak, geride konumlanan dil kökü\n🔹 Kilo fazlalığı ve boyun çevresinin artması\n🔹 Alkol, sigara ve yatıştırıcı etkili ilaçlar\n🔹 Sırtüstü yatmak ve yaşın ilerlemesi\n\nHer horlama uyku apnesi anlamına gelmez. Ancak yakınlarınızın fark ettiği nefes duraklamaları, sabah dinlenmeden uyanmak, baş ağrısı ve gün içi aşırı uyku hali varsa değerlendirme yaptırmak önemlidir.\n\nDeğerlendirme nasıl yapılır? Hekim öykünüzü dinler, burun, ağız ve boğaz bölgesini muayene eder. Gerekli görülürse uyku testi istenir. Tedavi nedene göre planlanır: kilo kontrolü, alkolden kaçınma, yan yatma gibi düzenlemeler, burun tıkanıklığının tedavisi, ağız içi aparey, pozitif basınçlı cihaz veya uygun hastalarda cerrahi seçenekler. Hangisinin size uygun olduğuna muayeneden sonra hekiminizle birlikte karar verilir.\n\nÇocuklarda düzenli horlama ve ağızdan nefes alma da göz ardı edilmemelidir.\n\nBu paylaşım genel bilgilendirme amaçlıdır; kişiye özel tanı ve tedavi yerine geçmez. Şikâyetleriniz için bir kulak burun boğaz hekimine danışın.\n\nKaliteli uyku, genel sağlığın önemli bir parçasıdır. 💙\n\n#Horlama #UykuApnesi #Uyku #KulakBurunBoğaz #KBB #BurunTıkanıklığı #Bademcik #GenizEti #SağlıklıUyku #UykuSağlığı",
+  "etiketler": [
+    "#Horlama",
+    "#HorlamaNedenleri",
+    "#UykuApnesi",
+    "#Uyku",
+    "#SağlıklıUyku",
+    "#UykuSağlığı",
+    "#KulakBurunBoğaz",
+    "#KBB",
+    "#BurunTıkanıklığı",
+    "#BurunEğriliği",
+    "#Bademcik",
+    "#GenizEti",
+    "#Sağlık"
+  ]
+}

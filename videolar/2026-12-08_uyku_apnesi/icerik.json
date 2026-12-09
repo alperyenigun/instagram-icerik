@@ -1,0 +1,85 @@
+{
+  "kapak_baslik": "Gün boyu uykulu hissediyor musunuz?",
+  "kapak_alt": "Uyku apnesi, gündüz uykululuğu ve trafik güvenliği",
+  "kapak_gorsel": "uyuyan",
+  "kapak_anlatim": "Gün içinde gözleriniz kapanıyor mu? Bunun nedenlerinden biri uykuda nefesin bölünmesi olabilir.",
+  "sayfalar": [
+    {
+      "baslik": "Uyku apnesi ve gündüz uykululuğu",
+      "maddeler": [
+        "Uykuda hava yolu tekrar tekrar daralır veya kapanır, nefes kısa süre durur.",
+        "Bu duraklamalar uykuyu böler; kişi çoğu zaman bunun farkında olmaz.",
+        "Sonuçta uyku yeterli sürede olsa bile dinlendirici olmayabilir."
+      ],
+      "gorsel": "nefes_grafik",
+      "anlatim": "Gündüz uykusunun ardında çoğu zaman gece bölünen bir uyku var. Uyku apnesinde nefes uykuda tekrar tekrar duraksar."
+    },
+    {
+      "baslik": "Neden olur, kimleri ilgilendirir?",
+      "maddeler": [
+        "Fazla kilo, boyun çevresinin artması ve ileri yaş zemin hazırlayabilir.",
+        "Burun tıkanıklığı, bademcik büyüklüğü veya dil kökü yapısı etkili olabilir.",
+        "Alkol ve bazı yatıştırıcılar uykuda hava yolunu gevşetip daraltabilir."
+      ],
+      "gorsel": "hava_yolu",
+      "anlatim": "Peki hava yolu neden daralıyor? Kilo, yaş, burun ve boğaz yapısı gibi birkaç etken bir araya gelebiliyor."
+    },
+    {
+      "baslik": "Gündüz ve gece hangi belirtiler var?",
+      "maddeler": [
+        "Yüksek sesli horlama ve yakınların fark ettiği nefes duraksamaları",
+        "Sabah baş ağrısı, ağız kuruluğu ve dinlenmeden uyanma",
+        "Gün içinde uyuklama, dikkat dağınıklığı ve unutkanlık",
+        "Sinirlilik ve çabuk yorulma"
+      ],
+      "gorsel": null,
+      "anlatim": "Belirtiler yalnızca geceyle sınırlı değil. Sabahki baş ağrısı, gün içi uyuklama ve dikkat dağınıklığı da önemli ipuçları."
+    },
+    {
+      "baslik": "Trafikte ve iş yerinde dikkat",
+      "maddeler": [
+        "Uykululuk dikkati ve tepki süresini azaltır; kısa süreli istemsiz uykular olabilir.",
+        "Tedavi edilmemiş uyku apnesinde trafik kazası riskinin arttığı bilinmektedir.",
+        "Direksiyonda göz kapakları ağırlaşırsa güvenli bir yerde durup dinlenin.",
+        "Sürücüler ve ağır makine kullananlar belirtileri ciddiye almalıdır."
+      ],
+      "gorsel": null,
+      "anlatim": "Bu durum en çok araç kullanırken önem kazanıyor. Dikkat azalınca tepki süresi uzuyor; uykulu hissedince durup dinlenmek gerekir."
+    },
+    {
+      "baslik": "Tanı ve tedavi seçenekleri",
+      "maddeler": [
+        "Tanı; hekim muayenesi ve gerekirse uyku testi ile konur.",
+        "Kilo kontrolü, alkolden kaçınma ve uyku düzeni tedavinin parçası olabilir.",
+        "Basınçlı hava cihazı, ağız içi aparey veya seçilmiş olgularda cerrahi düşünülebilir."
+      ],
+      "gorsel": "uyku_testi",
+      "anlatim": "İyi haber şu: tanı koymak mümkün. Uyku testiyle durum netleşiyor, tedavi ise kişiye göre hekim tarafından planlanıyor."
+    },
+    {
+      "baslik": "Ne zaman hekime başvurmalı?",
+      "maddeler": [
+        "Horlama ile gündüz uykululuğu birlikte varsa",
+        "Yakınlarınız uykuda nefes durmalarını fark ettiyse",
+        "Araç kullanırken uykuya dalma veya dalgınlık yaşadıysanız",
+        "Sabah baş ağrısı ve dinlenmeden kalkma sürekliyse"
+      ],
+      "gorsel": null,
+      "anlatim": "Bu belirtilerden birkaçı size tanıdık geliyorsa, özellikle sürücüyseniz, bir hekime danışarak değerlendirme yaptırmanız yerinde olur."
+    }
+  ],
+  "aciklama": "Gün boyu uykulu hissetmek her zaman yorgunluktan kaynaklanmaz. 😴\n\nUyku apnesinde, uyku sırasında üst hava yolu tekrar tekrar daralır ya da kapanır ve nefes kısa süreliğine durur. Bu durum uykuyu sık sık böler. Kişi sabah kalktığında çoğu zaman bunun farkında değildir; ancak gün içinde yorgunluk ve uyku hali yaşayabilir.\n\nGündüz uykululuğu dikkati, hafızayı ve tepki süresini olumsuz etkileyebilir. Bu nedenle araç kullanırken ya da makine başında çalışırken özel bir önem taşır. Tedavi edilmemiş uyku apnesi olan kişilerde trafik kazası riskinin arttığı bilinmektedir. Direksiyon başında göz kapaklarının ağırlaşması, yolu hatırlamama ya da şeritten kayma gibi durumlar uyarıcıdır. Böyle bir anda güvenli bir yerde durup dinlenmek gerekir.\n\nFazla kilo, ileri yaş, burun tıkanıklığı, bademcik büyüklüğü, alkol ve bazı yatıştırıcıların kullanımı gibi etkenler uyku apnesine zemin hazırlayabilir. Belirtiler arasında yüksek sesli horlama, uykuda nefes duraksamaları, sabah baş ağrısı, ağız kuruluğu ve gün içinde konsantrasyon güçlüğü yer alır.\n\nTanı; hekim muayenesi ve gerekirse uyku testi ile konur. Tedavi kişiye göre değişir. Yaşam tarzı düzenlemeleri, basınçlı hava cihazı, ağız içi apareyler ya da uygun görülen kişilerde cerrahi yaklaşımlar gündeme gelebilir. Hangi yöntemin uygun olduğuna hekiminiz değerlendirme sonrasında karar verir.\n\nHorlama ve gündüz uykululuğu birlikte varsa, özellikle de sürücüyseniz, bir sağlık kuruluşunda değerlendirilmeniz önemlidir.\n\nSağlıklı günler dilerim. 🌙",
+  "etiketler": [
+    "#uykuapnesi",
+    "#horlama",
+    "#gündüzuykululuğu",
+    "#trafikgüvenliği",
+    "#uykusağlığı",
+    "#kulakburunboğaz",
+    "#sağlıklıuyku",
+    "#uykutesti",
+    "#nefesdurması",
+    "#halksağlığı",
+    "#sağlıkbilgisi"
+  ]
+}

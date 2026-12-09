@@ -1,0 +1,85 @@
+{
+  "kapak_baslik": "Bademcik ameliyatı sonrası ne yenir?",
+  "kapak_alt": "İyileşme döneminde beslenme için genel bilgiler",
+  "kapak_gorsel": "bademcik",
+  "kapak_anlatim": "Bademcik ameliyatından sonra ne yiyip içeceğinizi merak ediyor musunuz?",
+  "sayfalar": [
+    {
+      "baslik": "Ameliyattan sonra boğazda ne olur?",
+      "maddeler": [
+        "Bademcikler alınınca boğazda açık bir yara yüzeyi kalır",
+        "Bu bölge beyazımsı-sarımsı bir tabakayla kaplanabilir, bu olağandır",
+        "Yutkunurken ağrı olur, ağrı kulağa yansıyabilir",
+        "İyileşme genellikle 1-2 hafta sürer, kişiden kişiye değişir"
+      ],
+      "gorsel": null,
+      "anlatim": "Önce iyileşmenin nasıl işlediğine bakalım. Ameliyattan sonra boğazda yara oluşur ve yutkunmak bir süre zorlayabilir."
+    },
+    {
+      "baslik": "İlk günlerde neler tercih edilir?",
+      "maddeler": [
+        "Su ve ılık ya da soğuk sıvılar",
+        "Yoğurt, muhallebi, püre gibi yumuşak gıdalar",
+        "Ezilmiş ya da süzülmüş, kolay yutulan çorbalar"
+      ],
+      "gorsel": "bademcik",
+      "anlatim": "Peki bu dönemde ne yiyelim? Yara yüzeyini zorlamayan, yumuşak ve kolay yutulan besinler iyi bir başlangıçtır."
+    },
+    {
+      "baslik": "Nelerden kaçınılmalı?",
+      "maddeler": [
+        "Çok sıcak yiyecek ve içecekler",
+        "Cips, kraker, kızarmış ekmek kabuğu gibi sert ve keskin gıdalar",
+        "Baharatlı ve asitli besinler: turunçgil suları, turşu, acı",
+        "Hekim izin vermeden gargara ya da sert fırçalama"
+      ],
+      "gorsel": null,
+      "anlatim": "Kaçınmamız gerekenler de var. Sert, keskin, çok sıcak, baharatlı ve asitli gıdalar yarayı tahriş edebilir."
+    },
+    {
+      "baslik": "Sıvı alımı neden önemli?",
+      "maddeler": [
+        "Ağrı yüzünden az içmek vücutta sıvı eksikliğine yol açabilir",
+        "Küçük yudumlarla, gün boyu sık sık sıvı alın",
+        "Çocuklarda ağız kuruluğu ve idrarın azalması uyarıcıdır"
+      ],
+      "gorsel": null,
+      "anlatim": "Yemekten bile önemlisi sıvı almak. Ağrı olsa da gün boyu küçük yudumlarla içmek iyileşmeye yardımcı olur."
+    },
+    {
+      "baslik": "Normal beslenmeye nasıl dönülür?",
+      "maddeler": [
+        "Katı gıdalara geçiş yavaş ve kademeli olmalıdır",
+        "Zamanlama ameliyatı yapan hekimin talimatına göre belirlenir",
+        "Ağrı kesici kullanımı da hekimin önerdiği şekilde olmalıdır"
+      ],
+      "gorsel": "bademcik",
+      "anlatim": "Kendinizi iyi hissettiğinizde de acele etmeyin. Normal beslenmeye kademeli dönün ve hekiminizin talimatlarını izleyin."
+    },
+    {
+      "baslik": "Ne zaman hekime başvurmalı?",
+      "maddeler": [
+        "Ağızdan taze, parlak kırmızı kanama ya da kanlı kusma",
+        "Sıvı alamama, idrarın belirgin azalması",
+        "Yüksek ateş ya da nefes almada zorluk",
+        "Giderek artan, kontrol edilemeyen ağrı"
+      ],
+      "gorsel": null,
+      "anlatim": "Son olarak, kanama, sıvı alamama, yüksek ateş ya da nefes darlığında vakit kaybetmeden hekiminize ya da sağlık kuruluşuna başvurun."
+    }
+  ],
+  "aciklama": "Bademcik ameliyatından sonra ne yiyip içeceğiniz, iyileşme sürecini rahat geçirmenizde önemli rol oynar. 🥣\n\nAmeliyatta bademcikler alındıktan sonra boğazda açık bir yara yüzeyi kalır. Bu bölge birkaç gün içinde beyazımsı-sarımsı bir tabakayla kaplanabilir; bu, iyileşmenin olağan bir parçasıdır. İyileşme genellikle 1-2 hafta sürer, süre kişiden kişiye değişir. Bu dönemde yutkunmak zorlayabilir, ağrı kulağa da yansıyabilir.\n\nİlk günlerde su, ılık ya da soğuk çorba, yoğurt, muhallebi ve püre gibi yumuşak, kolay yutulan besinler tercih edilir. Çok sıcak yiyecek ve içeceklerden; cips, kraker, kızarmış ekmek kabuğu gibi sert ve keskin gıdalardan; baharatlı ve asitli besinlerden kaçınmak yarayı tahriş etmemek açısından önerilir.\n\nBeslenmeden de önemlisi yeterli sıvı almaktır. Ağrı nedeniyle az içmek sıvı eksikliğine yol açabilir; bu da ağrıyı ve halsizliği artırabilir. Gün boyunca küçük yudumlarla sık sık içmek yardımcı olur. Çocuklarda ağız kuruluğu, idrarın belirgin azalması ve aşırı halsizlik dikkat edilmesi gereken işaretlerdir.\n\nKatı gıdalara geçiş kademeli olmalıdır. Hangi besine ne zaman başlanacağı ameliyatın türüne ve iyileşmeye göre değişebilir; bu konuda ameliyatı yapan hekimin talimatları esastır. Ağrı kesici kullanımı da hekimin önerdiği şekilde olmalıdır; ağrı kontrol altındayken yutmak daha kolaydır.\n\nŞu durumlarda gecikmeden hekiminize ya da en yakın sağlık kuruluşuna başvurun:\n🔹 Ağızdan taze, parlak kırmızı kanama veya kanlı kusma\n🔹 Sıvı alamama, idrarın belirgin azalması\n🔹 Yüksek ateş ya da nefes almada zorluk\n🔹 Giderek artan, kontrol edilemeyen ağrı\n\nYara üzerindeki kabuklar genellikle ilk haftanın sonu ile ikinci hafta arasında düşer. Bu dönemde yara yüzeyinden kanama görülebileceği için yukarıdaki uyarı işaretlerine dikkat etmek yeterlidir.\n\nBu paylaşım genel bilgilendirme amaçlıdır, kişiye özel tanı ve tedavi yerine geçmez. 💙",
+  "etiketler": [
+    "#bademcik",
+    "#bademcikameliyatı",
+    "#tonsillektomi",
+    "#ameliyatsonrasıbeslenme",
+    "#iyileşmesüreci",
+    "#kulakburunboğaz",
+    "#KBB",
+    "#boğazağrısı",
+    "#sağlıklıbeslenme",
+    "#halksağlığı",
+    "#sağlıkbilgisi"
+  ]
+}

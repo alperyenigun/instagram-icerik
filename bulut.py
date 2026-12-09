@@ -7,6 +7,8 @@ bu betik çizer, videoyu üretir ve geçmişi tutar. Paylaşım Windsor bağlant
   python3 bulut.py uret icerik.json      -> denetler, kartları ve videoyu videolar/<ad>/ içine üretir
   python3 bulut.py kaydet <ad> <media_id> <link>   -> geçmişe "paylasildi" olarak ekler
   python3 bulut.py hata <ad> "<mesaj>"   -> geçmişe "hata" olarak ekler
+  python3 bulut.py sirada                -> bekleyenler.json'daki sıradaki hazır video
+  python3 bulut.py cikar <ad>            -> paylaşılan videoyu bekleyenler listesinden çıkarır
 """
 import datetime as dt, json, subprocess, sys
 from pathlib import Path
@@ -110,6 +112,20 @@ if __name__ == "__main__":
         uret(k[1])
     elif k[0] == "kaydet":
         _kayit(k[1], durum="paylasildi", media_id=k[2], link=k[3] if len(k) > 3 else "")
+    elif k[0] == "sirada":
+        q = json.loads((KOK / "bekleyenler.json").read_text(encoding="utf-8")) if (KOK / "bekleyenler.json").exists() else []
+        if not q:
+            print(json.dumps({"bos": True}))
+        else:
+            ad = q[0]["ad"]
+            print(json.dumps({**q[0], "kalan": len(q),
+                              "video_url": f"{SITE}/videolar/{ad}/reels.mp4",
+                              "kapak_url": f"{SITE}/videolar/{ad}/kapak.jpg",
+                              "aciklama_dosyasi": str(VIDEOLAR / ad / "aciklama.txt")}, ensure_ascii=False, indent=2))
+    elif k[0] == "cikar":
+        f = KOK / "bekleyenler.json"
+        q = [x for x in json.loads(f.read_text(encoding="utf-8")) if x["ad"] != k[1]]
+        f.write_text(json.dumps(q, ensure_ascii=False, indent=2), encoding="utf-8")
     elif k[0] == "hata":
         _kayit(k[1], durum="hata", hata=k[2])
     else:
