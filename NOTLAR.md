@@ -24,3 +24,9 @@
 ## Açık işler
 - Windsor deneme süresi bitmeden: ücretsiz tek kaynak Instagram'a ayrılacak; Google paylaşımları için Google Business Profile API başvurusu yapılıp Mac/bulut tarafına taşınacak (ya da ~19 $/ay plan).
 - İlk bulut gönderisi başarıyla çıkınca Mac'teki günlük launchd görevi kapatılacak (çift gönderi olmasın).
+
+## Öncesi-sonrası paylaşımları (10 Aralık 2026'da eklendi)
+- Zamanlanmış görev "Instagram öncesi-sonrası (iki günde bir)": ayın çift günleri 18:47 civarı, onaysız. Konu videoları tek günlerde.
+- Fotoğraflar Instagram arşivinden (Masaüstü/instagram-dr.alperyenigun-2026-12-09-...) seçildi; ilk grup 20 gönderi (Ocak–Ekim 2026), `oncesi-sonrasi` dalında. Kuyruk: `oncesi_sonrasi.json`.
+- Fotoğraflar silinmiyor; liste bitince başa dönülür. Arşivde ~250 aday gönderi daha var, yeni grup eklenebilir.
+- Her açıklamada hasta adı yok; "hastamızın izniyle" ve "sonuçlar kişiden kişiye değişir" notları var.
