@@ -7,6 +7,8 @@ bu betik çizer, videoyu üretir ve geçmişi tutar. Paylaşım Windsor bağlant
   python3 bulut.py uret icerik.json      -> denetler, kartları ve videoyu videolar/<ad>/ içine üretir
   python3 bulut.py kaydet <ad> <media_id> <link>   -> geçmişe "paylasildi" olarak ekler
   python3 bulut.py hata <ad> "<mesaj>"   -> geçmişe "hata" olarak ekler
+  python3 bulut.py os_sirada             -> sıradaki öncesi-sonrası gönderisi (görseller herkese açık adreste)
+  python3 bulut.py os_kaydet <no> <media_id> -> öncesi-sonrası paylaşımını geçmişe ekler
   python3 bulut.py sirada                -> bekleyenler.json'daki sıradaki hazır video
   python3 bulut.py cikar <ad>            -> paylaşılan videoyu bekleyenler listesinden çıkarır
 """
@@ -126,6 +128,18 @@ if __name__ == "__main__":
         f = KOK / "bekleyenler.json"
         q = [x for x in json.loads(f.read_text(encoding="utf-8")) if x["ad"] != k[1]]
         f.write_text(json.dumps(q, ensure_ascii=False, indent=2), encoding="utf-8")
+    elif k[0] == "os_sirada":
+        # Öncesi-sonrası kuyruğu: en uzun süredir paylaşılmamış gönderi (hiç paylaşılmamışlar önce, sırayla).
+        q = json.loads((KOK / "oncesi_sonrasi.json").read_text(encoding="utf-8"))
+        g = [x for x in P.gecmis_oku() if x.get("tur") == "oncesi_sonrasi" and x.get("durum") == "paylasildi"]
+        son = {}
+        for x in g:
+            son[x["no"]] = max(son.get(x["no"], ""), x["tarih"])
+        q.sort(key=lambda x: (son.get(x["no"], ""), x["no"]))
+        print(json.dumps({**q[0], "daha_once_paylasildi": son.get(q[0]["no"])}, ensure_ascii=False, indent=2))
+    elif k[0] == "os_kaydet":
+        P.gecmis_yaz(dict(tarih=bugun().isoformat(), tur="oncesi_sonrasi", no=int(k[1]), media_id=k[2],
+                          kaynak="bulut", durum="paylasildi", kategori="oncesi_sonrasi"))
     elif k[0] == "hata":
         _kayit(k[1], durum="hata", hata=k[2])
     else:
