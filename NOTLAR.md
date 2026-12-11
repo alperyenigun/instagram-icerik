@@ -34,3 +34,4 @@
 ## 11 Aralık 2026
 - Mac'teki `insta-otomatik` günlük programı kapatıldı (ayarlar.json: `devre_disi: true`). Konu videoları yalnızca buradaki tek gün / çift gün düzeniyle paylaşılır.
 - Mac'te kalan 3 hazır video `bekleyenler.json` sonuna eklendi: kulak zarı delinmesi, septum / tek taraflı tıkanıklık, burun kırığı.
+- Drive klasörü "Instagram Havuzu - Öncesi Sonrası" (id 1paEP9CmlR9tzpJkO6JXqz2o0jIvwwyTJ) açıldı. Kullanıcının attığı hasta fotoğrafları öncesi-sonrası günlerinde, eski listeden ÖNCE paylaşılır. Klasöre tek atılan fotoğraf = tek görsel gönderi; bir alt klasördeki fotoğraflar = kaydırmalı gönderi. Paylaşılanlar `havuz.json`'a Drive kimliğiyle yazılır, görseller `havuz/` altında tutulur.
