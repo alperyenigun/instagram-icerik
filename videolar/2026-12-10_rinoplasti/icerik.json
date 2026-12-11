@@ -1,0 +1,86 @@
+{
+  "kapak_baslik": "Burnunuz darbe aldı mı?",
+  "kapak_alt": "Burun kırığı sonrası ilk adımlar ve dikkat edilmesi gerekenler",
+  "kapak_gorsel": "burun_profil",
+  "kapak_anlatim": "Burnunuza darbe aldınız; şimdi ne yapmalısınız?",
+  "sayfalar": [
+    {
+      "baslik": "Burun kırığı nedir?",
+      "maddeler": [
+        "Burun kemiği veya kıkırdağında çatlak ya da kırık oluşmasıdır",
+        "Yüzün öne çıkan yapısı olduğu için darbeden sık etkilenir",
+        "Burun orta duvarı (septum) da aynı anda zarar görebilir"
+      ],
+      "gorsel": "burun_profil",
+      "anlatim": "Önce konuyu tanıyalım: burun kırığı, burnu oluşturan kemik veya kıkırdağın darbeyle çatlaması ya da kırılmasıdır."
+    },
+    {
+      "baslik": "Neden olur, nasıl anlaşılır?",
+      "maddeler": [
+        "Düşme, spor yaralanması, kavga veya trafik kazası gibi darbeler",
+        "Şişlik, morarma, dokununca ağrı ve burun kanaması görülebilir",
+        "Burun şeklinde değişiklik ya da burun tıkanıklığı eşlik edebilir",
+        "Şişlik nedeniyle eğrilik ilk günlerde belli olmayabilir"
+      ],
+      "gorsel": null,
+      "anlatim": "Peki nasıl olur? Çoğunlukla bir darbe sonrası şişlik, morarma, kanama ve tıkanıklık gibi belirtiler ortaya çıkar."
+    },
+    {
+      "baslik": "Hemen sonrasında neler yapılabilir?",
+      "maddeler": [
+        "Başınızı dik tutup hafif öne eğin; burun kanatlarını 10-15 dk sıkın",
+        "Bez sarılı soğuk uygulamayı aralıklarla yapın; buzu doğrudan cilde koymayın",
+        "Burnu sümkürmeyin, kurcalamayın; eğriliği kendiniz düzeltmeye çalışmayın",
+        "En kısa sürede bir hekime muayene olun"
+      ],
+      "gorsel": null,
+      "anlatim": "İlk anda sakin kalıp kanamayı kontrol etmek, soğuk uygulama yapmak ve burna dokunmamak önemlidir; ardından hekime görünün."
+    },
+    {
+      "baslik": "Tanı ve tedavi nasıl planlanır?",
+      "maddeler": [
+        "Tanı çoğunlukla muayene ile konur; gerekirse görüntüleme istenebilir",
+        "Şişlik azalınca kemiklerin durumu daha net değerlendirilir",
+        "Kırık yoksa takip, yer değiştirmişse yerine oturtma ya da cerrahi gündeme gelebilir"
+      ],
+      "gorsel": "septum",
+      "anlatim": "Hekim muayenesinde burun kemiği ve septum değerlendirilir; tedavi, kırığın durumuna göre kişiden kişiye değişir."
+    },
+    {
+      "baslik": "İyileşme döneminde dikkat edilecekler",
+      "maddeler": [
+        "Darbe riski olan spor ve aktivitelerden hekimin önerdiği süre kadar uzak durun",
+        "Burna baskı yapan gözlük gibi nesneler konusunda hekiminize danışın",
+        "Uyurken başı yüksekte tutmak şişliğin azalmasına yardımcı olabilir",
+        "Kontrollere gidin; eğrilik ya da tıkanıklık kalırsa sonradan değerlendirilebilir"
+      ],
+      "gorsel": null,
+      "anlatim": "İyileşirken burnu yeni darbelerden korumak ve kontrollere gitmek önemli; kalıcı şikâyet olursa sonradan da değerlendirilebilir."
+    },
+    {
+      "baslik": "Ne zaman hekime başvurmalı?",
+      "maddeler": [
+        "Kanama 15-20 dakika baskıya rağmen durmuyorsa",
+        "Burun içinde şişlik ve belirgin tıkanıklık varsa hemen başvurun",
+        "Berrak sulu akıntı, şiddetli baş ağrısı, çift görme ya da bilinç değişikliği varsa acile gidin",
+        "Şekil bozukluğu veya tıkanıklık günler sonra da sürüyorsa"
+      ],
+      "gorsel": null,
+      "anlatim": "Son olarak, durmayan kanama, burun içi şişlik, berrak akıntı veya görme şikâyeti gibi durumlarda vakit kaybetmeden hekime başvurun."
+    }
+  ],
+  "aciklama": "Burnunuza darbe aldıktan sonra ne yapacağınızı biliyor musunuz? 🤔\n\nBurun kırığı, burnu oluşturan kemik veya kıkırdağın darbeyle çatlaması ya da kırılmasıdır. Burun yüzün en çok öne çıkan yapısı olduğu için düşme, spor yaralanması ve kazalarda sık etkilenir. Bazen burun orta duvarı olan septum da bu durumdan etkilenebilir.\n\nBelirtiler arasında şişlik, morarma, dokununca ağrı, burun kanaması, burun şeklinde değişiklik ve tıkanıklık sayılabilir. İlk günlerde şişlik fazla olduğu için eğrilik her zaman net anlaşılmayabilir.\n\nİlk anda sakin kalmak önemlidir. Başınızı dik tutup hafifçe öne eğerek burun kanatlarını 10-15 dakika sıkabilirsiniz. İnce bir bezle sarılmış soğuk uygulamayı aralıklarla yapabilirsiniz. Burnu sümkürmekten, kurcalamaktan ve eğriliği kendiniz düzeltmeye çalışmaktan kaçının.\n\nTanı çoğunlukla muayene ile konur; gerekli görülürse görüntüleme yapılabilir. Şişlik azaldıkça kemiklerin durumu daha net değerlendirilir. Tedavi kırığın türüne göre değişir: bazı durumlarda yalnızca takip yeterli olabilir, bazı durumlarda kırığın yerine oturtulması ya da cerrahi gerekebilir. Bu karar muayene sonrası hekim tarafından verilir.\n\nİyileşme sürecinde burnu yeni darbelerden korumak ve kontrollere gitmek önemlidir. Spor ve gözlük kullanımı gibi konularda hekiminizin önerilerine uyun.\n\nŞu durumlarda gecikmeden sağlık kuruluşuna başvurun: durmayan kanama, burun içinde şişlik ve belirgin tıkanıklık, berrak sulu akıntı, şiddetli baş ağrısı, çift görme veya bilinç değişikliği.\n\nBu içerik genel bilgilendirme amaçlıdır; kişisel değerlendirme için hekiminize danışın.\n\nSağlıklı nefesler dileriz.",
+  "etiketler": [
+    "#burunkırığı",
+    "#burunkemiği",
+    "#rinoplasti",
+    "#kulakburunboğaz",
+    "#burunkanaması",
+    "#buruntravması",
+    "#septum",
+    "#buruntıkanıklığı",
+    "#ilkyardım",
+    "#sağlıkbilgisi",
+    "#burunsağlığı"
+  ]
+}

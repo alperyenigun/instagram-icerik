@@ -1,0 +1,99 @@
+{
+  "kapak_baslik": "Kulak zarınız delinmiş olabilir mi?",
+  "kapak_alt": "Kulak zarı delinmesi ve işitme kaybı hakkında bilmeniz gerekenler",
+  "kapak_gorsel": "kulak",
+  "kapak_anlatim": "Kulağınızda ani bir ağrı ve işitme azalması mı yaşadınız?",
+  "sayfalar": [
+    {
+      "baslik": "Kulak zarı nedir, delinme nedir?",
+      "maddeler": [
+        "Kulak zarı, dış kulağı orta kulaktan ayıran ince bir zardır.",
+        "Sesi titreşime çevirerek orta kulağa iletir, orta kulağı korur.",
+        "Bu zarda oluşan açıklığa kulak zarı delinmesi (perforasyon) denir."
+      ],
+      "gorsel": "kulak",
+      "anlatim": "Önce kulak zarının ne olduğuna bakalım: ince bir zar, ama sesin iletilmesinde ve orta kulağın korunmasında önemli görev üstlenir."
+    },
+    {
+      "baslik": "Neden delinir?",
+      "maddeler": [
+        "Tekrarlayan veya uzun süren orta kulak enfeksiyonları",
+        "Kulağa darbe, basınç değişikliği veya ani yüksek ses",
+        "Kulak temizlemek için sokulan çubuk, kalem gibi cisimler",
+        "Daha önce takılan tüpler veya geçirilmiş kulak ameliyatları"
+      ],
+      "gorsel": null,
+      "anlatim": "Peki bu zar nasıl zarar görür? En sık nedenler enfeksiyonlar, darbeler, basınç değişiklikleri ve kulağa sokulan cisimlerdir."
+    },
+    {
+      "baslik": "Hangi belirtiler görülebilir?",
+      "maddeler": [
+        "İşitme azalması veya kulakta tıkanıklık hissi",
+        "Kulaktan akıntı ya da bazen kanlı akıntı",
+        "Kulak çınlaması, ani başlayan kulak ağrısı",
+        "Bazı kişilerde belirgin bir yakınma olmayabilir"
+      ],
+      "gorsel": null,
+      "anlatim": "Belirtiler kişiden kişiye değişir; işitme azalması, akıntı ve çınlama sık görülür, ama bazen hiç şikâyet olmayabilir."
+    },
+    {
+      "baslik": "İşitme kaybı neden olur?",
+      "maddeler": [
+        "Zar sesi tam titreştiremez, ses orta kulağa yeterince iletilemez.",
+        "Bu durum genellikle iletim tipi işitme kaybına yol açar.",
+        "Kayıp miktarı delik boyutuna ve orta kulağın durumuna göre değişir."
+      ],
+      "gorsel": "kulak",
+      "anlatim": "İşitme kaybı da bu yüzden olur: zar sesi iyi iletemez, kayıp ise deliğin boyutuna ve orta kulağın durumuna göre değişir."
+    },
+    {
+      "baslik": "Tanı ve tedavi seçenekleri",
+      "maddeler": [
+        "Tanı, KBB muayenesi ve kulak zarının hekim tarafından görüntülenmesiyle konur.",
+        "İşitme testi (odyometri) kaybın türünü ve düzeyini gösterir.",
+        "Bazı küçük delikler kendiliğinden kapanabilir; hekim takibi gerekir.",
+        "Kapanmayan deliklerde zar onarımı (timpanoplasti) gibi seçenekler değerlendirilir."
+      ],
+      "gorsel": null,
+      "anlatim": "Tanıda hekim muayenesi ve işitme testi yol göstericidir; tedavi ise deliğin durumuna göre takip ya da cerrahi onarım olabilir. Hangisinin uygun olduğuna hekim karar verir."
+    },
+    {
+      "baslik": "Nelere dikkat etmeli?",
+      "maddeler": [
+        "Kulağa çubuk, kalem gibi cisim sokmayın.",
+        "Hekim aksini söylemedikçe kulağınızı suyla temas ettirmemeye özen gösterin.",
+        "Kulağa damla veya ilacı yalnızca hekim önerisiyle uygulayın."
+      ],
+      "gorsel": null,
+      "anlatim": "Günlük hayatta da küçük önlemler önemli: kulağı temizlemek için cisim sokmayın, su temasıyla ilgili hekim önerilerine uyun ve damlaları hekime sorarak kullanın."
+    },
+    {
+      "baslik": "Ne zaman hekime başvurmalı?",
+      "maddeler": [
+        "Ani işitme azalması veya kulakta ani ağrı ve akıntı varsa",
+        "Baş dönmesi, yüz kaslarında zayıflık eşlik ediyorsa",
+        "Kulak akıntısı birkaç günden uzun sürüyorsa",
+        "Darbe sonrası kulakta kanama veya işitme değişikliği olduysa"
+      ],
+      "gorsel": null,
+      "anlatim": "Özellikle ani işitme kaybı, baş dönmesi, süren akıntı veya darbe sonrası şikâyet varsa bir KBB hekimine başvurmanız önemlidir."
+    }
+  ],
+  "aciklama": "Kulağınızda ani bir ağrı, akıntı ya da işitme azalması mı oldu? Bunun nedenlerinden biri kulak zarı delinmesi olabilir. 👂\n\nKulak zarı, dış kulak yolu ile orta kulağı ayıran ince bir zardır. Sesi titreşime çevirerek iletir ve orta kulağı dış etkenlerden korur. Bu zarda oluşan açıklığa kulak zarı delinmesi (perforasyon) denir.\n\nNeden olur?\n🔹 Tekrarlayan veya uzun süren orta kulak enfeksiyonları\n🔹 Kulağa darbe, ani basınç değişikliği veya çok yüksek ses\n🔹 Kulağa çubuk, kalem gibi cisimlerin sokulması\n🔹 Daha önce takılan tüpler veya geçirilmiş kulak ameliyatları\n\nBelirtiler kişiden kişiye değişir. İşitme azalması, kulak çınlaması, kulakta dolgunluk hissi, akıntı ya da kanlı akıntı görülebilir. Bazı kişilerde ise belirgin bir şikâyet olmayabilir.\n\nİşitme kaybı, zarın sesi yeterince titreştirememesi nedeniyle ortaya çıkar. Kayıp miktarı deliğin boyutuna ve orta kulağın durumuna göre değişir.\n\nTanı, KBB muayenesiyle konur; işitme testi kaybın türünü ve düzeyini göstermeye yardımcı olur. Bazı küçük delikler kendiliğinden kapanabilir ve takip edilir. Kapanmayan deliklerde zar onarımı gibi cerrahi seçenekler değerlendirilebilir. Hangi yaklaşımın uygun olduğuna muayeneden sonra hekim karar verir.\n\nDikkat edilmesi gerekenler:\n✔️ Kulağı temizlemek için cisim sokmayın.\n✔️ Suyun kulağa kaçmasına karşı hekim önerilerine uyun.\n✔️ Damla ve ilaçları hekime danışmadan kullanmayın.\n\nAni işitme kaybı, baş dönmesi, kulak akıntısının uzaması veya darbe sonrası şikâyet varsa bir KBB hekimine başvurmanız önemlidir. 💙\n\nBu içerik genel bilgilendirme amaçlıdır; kişiye özel tanı veya tedavi yerine geçmez.",
+  "etiketler": [
+    "#kulakzarı",
+    "#kulakzarıdelinmesi",
+    "#perforasyon",
+    "#işitmekaybı",
+    "#kulakağrısı",
+    "#kulakakıntısı",
+    "#ortakulakiltihabı",
+    "#timpanoplasti",
+    "#kulakcerrahisi",
+    "#KBB",
+    "#kulaksağlığı",
+    "#işitmesağlığı",
+    "#kulakçınlaması",
+    "#odyometri"
+  ]
+}

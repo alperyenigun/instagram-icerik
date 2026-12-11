@@ -1,0 +1,85 @@
+{
+  "kapak_baslik": "Tek taraflı burun tıkanıklığınız mı var?",
+  "kapak_alt": "Septum deviasyonu ve nefes alma üzerine bilmeniz gerekenler",
+  "kapak_gorsel": "septum",
+  "kapak_anlatim": "Burnunuzun hep aynı tarafı mı tıkanıyor? Sebebi septum olabilir.",
+  "sayfalar": [
+    {
+      "baslik": "Septum nedir, deviasyon ne demek?",
+      "maddeler": [
+        "Septum, burnu ortadan ikiye bölen kıkırdak ve kemik duvardır",
+        "İdeal durumda düze yakındır; çoğu insanda bir miktar eğrilik bulunur",
+        "Eğrilik belirgin olup hava akımını engellerse septum deviasyonundan söz edilir"
+      ],
+      "gorsel": "septum",
+      "anlatim": "Önce tanımla başlayalım. Septum burnu ikiye ayıran duvardır; belirgin eğrilirse hava akışını zorlaştırabilir."
+    },
+    {
+      "baslik": "Neden olur?",
+      "maddeler": [
+        "Doğumsal ya da büyüme sürecinde gelişen farklılıklar",
+        "Çocukluk veya yetişkinlikte burna alınan darbeler",
+        "Önceki burun travmaları fark edilmemiş olabilir"
+      ],
+      "gorsel": null,
+      "anlatim": "Peki eğrilik neden oluyor? Çoğu zaman büyüme sürecindeki farklılıklar ya da geçmişte burna alınan darbeler rol oynar."
+    },
+    {
+      "baslik": "Hangi belirtiler görülebilir?",
+      "maddeler": [
+        "Sürekli ya da çoğunlukla tek taraflı burun tıkanıklığı",
+        "Ağızdan nefes alma, horlama, uykuda rahatsızlık",
+        "Burun kanaması, sinüs yakınmalarında artış, baş ağrısı"
+      ],
+      "gorsel": null,
+      "anlatim": "Belirtilere gelince; en sık tek taraflı tıkanıklık görülür. Horlama ve ağızdan nefes alma da eşlik edebilir."
+    },
+    {
+      "baslik": "Nefes alma neden etkilenir?",
+      "maddeler": [
+        "Burun içinde hava geçişi daralan bölgeden zorlaşır",
+        "Konka büyümesi ve alerji tıkanıklığı artırabilir",
+        "Her eğri septum şikâyete yol açmaz; belirti önemlidir"
+      ],
+      "gorsel": "burun_tikanik",
+      "anlatim": "Burun içi dar bir yoldur. Eğrilik, konka büyümesi ya da alerjiyle birleşince tıkanıklık daha belirgin hissedilebilir."
+    },
+    {
+      "baslik": "Tanı ve tedavi seçenekleri",
+      "maddeler": [
+        "Tanı, KBB muayenesi ve gerekirse endoskopik burun içi bakıyla konur",
+        "Alerji veya konka kaynaklı bileşenler için tıbbi tedaviler değerlendirilir",
+        "Şikâyet sürerse septoplasti adı verilen cerrahi gündeme gelebilir"
+      ],
+      "gorsel": null,
+      "anlatim": "Tanı muayeneyle konur. Tıbbi tedavi yetmezse septoplasti düşünülebilir; karar hekimle birlikte, kişiye göre verilir."
+    },
+    {
+      "baslik": "Ne zaman hekime başvurmalı?",
+      "maddeler": [
+        "Tıkanıklık haftalarca sürüyor ya da tekrarlıyorsa",
+        "Sık burun kanaması, tekrarlayan sinüzit veya uyku sorunu varsa",
+        "Burna darbe sonrası şekil bozukluğu veya tıkanıklık olduysa"
+      ],
+      "gorsel": null,
+      "anlatim": "Son olarak, şikâyetleriniz uzuyor ya da günlük yaşamınızı etkiliyorsa bir KBB hekimine görünmeniz yerinde olur."
+    }
+  ],
+  "aciklama": "Burnunuzun hep aynı tarafı mı tıkanıyor? Bunun nedeni septum deviasyonu olabilir. 👃\n\nSeptum, burnu ortadan ikiye ayıran kıkırdak ve kemik bölmedir. Birçok insanda bu bölme tam düz değildir ve çoğu zaman sorun yaratmaz. Eğrilik belirgin olduğunda ve hava akımını engellediğinde septum deviasyonundan söz edilir.\n\nNeden olur?\nDoğumsal özellikler, büyüme sürecindeki farklılıklar ve burna alınan darbeler başlıca nedenlerdir. Geçmişte unutulmuş küçük bir travma bile rol oynayabilir.\n\nBelirtiler neler?\n🔹 Sürekli ya da çoğunlukla tek taraflı burun tıkanıklığı\n🔹 Ağızdan nefes alma, horlama\n🔹 Burun kanaması, tekrarlayan sinüs yakınmaları, baş ağrısı\n\nTanı nasıl konur?\nTanı, KBB muayenesiyle konur. Gerektiğinde endoskopik kamerayla burun içi ayrıntılı incelenir. Tıkanıklığa konka büyümesi ve alerji gibi başka nedenler de eşlik edebilir; bu yüzden nedenin birlikte değerlendirilmesi önemlidir.\n\nTedavi seçenekleri nelerdir?\nŞikâyetlerin kaynağına göre önce tıbbi tedaviler değerlendirilebilir. Yakınmalar devam ederse septoplasti adı verilen cerrahi seçenek gündeme gelebilir. Her eğri septum ameliyat gerektirmez; karar muayeneden sonra kişiye göre verilir. Her işlemin olası riskleri vardır ve bunlar hekiminizle konuşulmalıdır.\n\nŞikâyetleriniz haftalarca sürüyorsa, sık burun kanaması ya da uyku sorunu yaşıyorsanız bir KBB hekimine danışın. 💙\n\nBu paylaşım genel bilgilendirme amaçlıdır; kişiye özel tanı veya tedavi yerine geçmez.",
+  "etiketler": [
+    "#septumdeviasyonu",
+    "#septoplasti",
+    "#burunTıkanıklığı",
+    "#nefesalma",
+    "#burunegriligi",
+    "#kulakburunboğaz",
+    "#KBB",
+    "#rinoplasti",
+    "#burunsağlığı",
+    "#horlama",
+    "#konka",
+    "#sinüzit",
+    "#burunkanaması",
+    "#sağlıkbilgisi"
+  ]
+}

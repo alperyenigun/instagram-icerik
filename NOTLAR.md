@@ -30,3 +30,7 @@
 - Fotoğraflar Instagram arşivinden (Masaüstü/instagram-dr.alperyenigun-2026-12-09-...) seçildi; ilk grup 20 gönderi (Ocak–Ekim 2026), `oncesi-sonrasi` dalında. Kuyruk: `oncesi_sonrasi.json`.
 - Fotoğraflar silinmiyor; liste bitince başa dönülür. Arşivde ~250 aday gönderi daha var, yeni grup eklenebilir.
 - Her açıklamada hasta adı yok; "hastamızın izniyle" ve "sonuçlar kişiden kişiye değişir" notları var.
+
+## 11 Aralık 2026
+- Mac'teki `insta-otomatik` günlük programı kapatıldı (ayarlar.json: `devre_disi: true`). Konu videoları yalnızca buradaki tek gün / çift gün düzeniyle paylaşılır.
+- Mac'te kalan 3 hazır video `bekleyenler.json` sonuna eklendi: kulak zarı delinmesi, septum / tek taraflı tıkanıklık, burun kırığı.
