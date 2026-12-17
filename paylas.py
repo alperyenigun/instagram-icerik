@@ -77,7 +77,7 @@ def gecmis_yaz(kayit):
 
 # ---------------------------------------------------------------- içerik
 def alt_konu_sec(kategori):
-    kullanilan = [k["alt_konu"] for k in gecmis_oku() if k.get("kategori") == kategori]
+    kullanilan = [k["alt_konu"] for k in gecmis_oku() if k.get("kategori") == kategori and k.get("durum") != "atlandi"]
     havuz = AYAR["konular"][kategori]
     tur = len(kullanilan) // len(havuz)                       # her tur tüm konular bir kez
     bu_tur = set(kullanilan[tur * len(havuz):])

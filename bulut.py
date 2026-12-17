@@ -45,7 +45,7 @@ def _ffmpeg_hazir():
 def siradaki_kategori():
     """Konu videoları sabit sırayla döner: son paylaşılan konu videosunun kategorisinden sonraki."""
     sira = P.AYAR.get("konu_sirasi") or list(P.AYAR["konular"])
-    g = [x for x in P.gecmis_oku() if x.get("durum") == "paylasildi" and x.get("kaynak") == "bulut"
+    g = [x for x in P.gecmis_oku() if x.get("durum") in ("paylasildi", "atlandi") and x.get("kaynak") == "bulut"
          and x.get("kategori") in sira]
     if not g:
         return sira[0]

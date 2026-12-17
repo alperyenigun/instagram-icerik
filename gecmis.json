@@ -221,5 +221,13 @@
     "durum": "paylasildi",
     "media_id": "18128781853941719",
     "link": ""
+  },
+  {
+    "tarih": "2026-12-17",
+    "kategori": "uyku_apnesi",
+    "alt_konu": "",
+    "kaynak": "bulut",
+    "durum": "atlandi",
+    "not": "kullanıcı isteğiyle bu tur atlandı"
   }
 ]
