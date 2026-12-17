@@ -25,7 +25,8 @@ GUNLER = ["pazartesi", "sali", "carsamba", "persembe", "cuma", "cumartesi", "paz
 IG_ID = "17841401517817152"
 KONU_ADI = {"rinoplasti": "Rinoplasti", "uyku_apnesi": "Uyku Apnesi", "horlama": "Horlama",
             "kulak": "Kulak Cerrahisi", "bademcik_genizeti": "Bademcik ve Geniz Eti",
-            "robotik_dil_koku": "Robotik Dil Kökü Cerrahisi"}
+            "robotik_dil_koku": "Robotik Dil Kökü Cerrahisi",
+            "tiroid": "Tiroid Cerrahisi"}
 
 
 # ---------------------------------------------------------------- yardımcılar

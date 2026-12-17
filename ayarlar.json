@@ -99,6 +99,20 @@
       "Çok seviyeli uyku apnesi cerrahisi",
       "Robotik cerrahide ameliyat nasıl yapılır",
       "Dil kökü cerrahisinden sonra uyku testi neden tekrarlanır"
+    ],
+    "tiroid": [
+      "Tiroid nodülü nedir, ne zaman önemlidir",
+      "Tiroid nodülünde ince iğne biyopsisi",
+      "Tiroid ameliyatı kimlere gerekir",
+      "Guatr ve boyunda şişlik",
+      "Tiroid ameliyatı sonrası ses değişikliği",
+      "Tiroid ameliyatı sonrası kalsiyum ve dikkat edilecekler",
+      "Tiroid kanseri: belirtiler ve tedavi seçenekleri",
+      "Tiroid ameliyatında sinir monitörizasyonu",
+      "Paratiroid bezleri ve tiroid cerrahisi",
+      "Hipertiroidi (zehirli guatr) ve cerrahi",
+      "Boyunda ele gelen kitle: ne zaman hekime",
+      "Tiroid ameliyatı sonrası iyileşme süreci"
     ]
   },
   "renkler": {
@@ -131,6 +145,11 @@
       "arka": "#163A6B",
       "vurgu": "#F2D58A",
       "yazi": "#F5F8FC"
+    },
+    "tiroid": {
+      "arka": "#EAF4F2",
+      "vurgu": "#2E8B7A",
+      "yazi": "#16332E"
     }
   },
   "yasakli_ifadeler": [
@@ -173,5 +192,14 @@
   "ses_hizi": 210,
   "kapak_ms": 2500,
   "seslendirme": false,
-  "onay_iste": false
+  "onay_iste": false,
+  "konu_sirasi": [
+    "rinoplasti",
+    "uyku_apnesi",
+    "kulak",
+    "tiroid",
+    "horlama",
+    "bademcik_genizeti",
+    "robotik_dil_koku"
+  ]
 }

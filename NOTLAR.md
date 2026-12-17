@@ -39,3 +39,8 @@
 ## 16 Aralık 2026 — Konuşma videoları havuzu
 - Drive klasörü "Instagram Havuzu - Konuşmalar" (id 1ZHS6riDJB9YygrYgngPI9qYobTK0mFUA) açıldı. Kullanıcı, Instagram arşivindeki kendi bilgilendirme konuşması videolarını buraya atacak.
 - Videolar depoya alınıp tek günlerin paylaşım listesine eklenecek; açıklamalar yeniden yazılacak (orijinal hashtag'lerden vaka bilgisi çıkarılmayacak).
+
+## 17 Aralık 2026 — konu sırası
+- Konu videoları artık haftanın gününe göre değil, sabit sırayla dönüyor (ayarlar.json `konu_sirasi`): rinoplasti → uyku apnesi → kulak → tiroid → horlama → bademcik/geniz eti → robotik dil kökü → başa.
+- Bekleyen hazır videolar yalnız kendi konusunun sırası gelince paylaşılır; o konuda hazır video yoksa yeni içerik üretilir. Alt konular her konuda tekrarsız döner.
+- Yeni kategori: tiroid (12 alt konu, `tiroid` çizimi).

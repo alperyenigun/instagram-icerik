@@ -42,11 +42,21 @@ def _ffmpeg_hazir():
                         "imageio-ffmpeg"], check=False)
 
 
+def siradaki_kategori():
+    """Konu videoları sabit sırayla döner: son paylaşılan konu videosunun kategorisinden sonraki."""
+    sira = P.AYAR.get("konu_sirasi") or list(P.AYAR["konular"])
+    g = [x for x in P.gecmis_oku() if x.get("durum") == "paylasildi" and x.get("kaynak") == "bulut"
+         and x.get("kategori") in sira]
+    if not g:
+        return sira[0]
+    return sira[(sira.index(g[-1]["kategori"]) + 1) % len(sira)]
+
+
 def durum():
     g = P.gecmis_oku()
     tarih = bugun().isoformat()
     paylasildi = any(k.get("tarih") == tarih and k.get("durum") == "paylasildi" for k in g)
-    kategori = P.AYAR["haftalik_plan"][P.GUNLER[bugun().weekday()]]
+    kategori = siradaki_kategori()
     alt_konu, son = P.alt_konu_sec(kategori)
     print(json.dumps({
         "tarih": tarih,
@@ -72,7 +82,7 @@ def uret(icerik_yolu):
     yasak = P._yasakli(icerik)
     if yasak:
         sys.exit(f"HATA: yasaklı ifade: {yasak}")
-    kategori = icerik.get("kategori") or P.AYAR["haftalik_plan"][P.GUNLER[bugun().weekday()]]
+    kategori = icerik.get("kategori") or siradaki_kategori()
     ad = f"{bugun().isoformat()}_{kategori}"
     klasor = VIDEOLAR / ad
     klasor.mkdir(parents=True, exist_ok=True)
@@ -116,6 +126,8 @@ if __name__ == "__main__":
         _kayit(k[1], durum="paylasildi", media_id=k[2], link=k[3] if len(k) > 3 else "")
     elif k[0] == "sirada":
         q = json.loads((KOK / "bekleyenler.json").read_text(encoding="utf-8")) if (KOK / "bekleyenler.json").exists() else []
+        kat = siradaki_kategori()   # yalnız sıradaki konudan hazır video varsa onu kullan
+        q = [x for x in q if x["ad"].split("_", 1)[1] == kat]
         if not q:
             print(json.dumps({"bos": True}))
         else:

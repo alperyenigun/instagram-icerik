@@ -334,12 +334,38 @@ def dil_koku(img, kutu, r):
     t.yapistir(img, kutu)
 
 
+def tiroid(img, kutu, r):
+    """Önden boyun (şematik): soluk borusu önünde kelebek biçimli tiroid bezi."""
+    t = _hazir(kutu)
+    # boyun dış hatları ve çene
+    t.egri(lambda u: (0.22 + 0.56 * u, 0.10 + 0.10 * math.sin(u * math.pi)), 0, 1, r["cizgi"], 4, a=150)
+    t.cizgi(_spline([0.30, 0.22, 0.32, 0.50, 0.30, 0.95]), r["cizgi"], 4, a=150)
+    t.cizgi(_spline([0.70, 0.22, 0.68, 0.50, 0.70, 0.95]), r["cizgi"], 4, a=150)
+    # gırtlak ve soluk borusu halkaları
+    t.kutu(0.45, 0.28, 0.55, 0.42, cizgi=r["cizgi"], kalinlik=4, r=0.03, a=200)
+    for y in [0.46 + 0.06 * i for i in range(8)]:
+        t.kutu(0.455, y, 0.545, y + 0.035, cizgi=r["cizgi"], kalinlik=3, r=0.015, a=160)
+    # tiroid: iki lob + istmus (vurgulu)
+    t.elips(0.33, 0.48, 0.47, 0.74, dolgu=r["vurgu"], a=210)
+    t.elips(0.53, 0.48, 0.67, 0.74, dolgu=r["vurgu"], a=210)
+    t.kutu(0.44, 0.58, 0.56, 0.64, dolgu=r["vurgu"], a=210, r=0.02)
+    # nodül örneği
+    t.elips(0.585, 0.56, 0.625, 0.60, cizgi=r["cizgi"], kalinlik=3)
+    t.yazi(0.20, 0.80, "tiroid bezi", r["vurgu"], 18, kalin=True)
+    t.cizgi([0.26, 0.78, 0.36, 0.66], r["vurgu"], 2, a=200)
+    t.yazi(0.84, 0.50, "nodül", r["cizgi"], 15)
+    t.cizgi([0.80, 0.52, 0.63, 0.58], r["cizgi"], 2, a=180)
+    t.yazi(0.50, 0.97, "soluk borusu", r["cizgi"], 14)
+    t.yapistir(img, kutu)
+
+
 KITAPLIK = {
     "nefes_grafik": nefes_grafik, "hava_yolu": hava_yolu, "uyuyan": uyuyan, "burun_profil": burun_profil,
     "septum": septum, "kalp": kalp, "kulak": kulak, "bademcik": bademcik,
-    "cilt_kalinligi": cilt_kalinligi, "odem_sure": odem_sure, "dil_koku": dil_koku, "cpap": cpap, "uyku_testi": uyku_testi, "burun_tikanik": burun_tikanik,
+    "cilt_kalinligi": cilt_kalinligi, "odem_sure": odem_sure, "dil_koku": dil_koku, "cpap": cpap, "uyku_testi": uyku_testi, "burun_tikanik": burun_tikanik, "tiroid": tiroid,
 }
 ACIKLAMA = {
+    "tiroid": "önden boyun: soluk borusu önünde kelebek biçimli tiroid bezi ve nodül",
     "uyuyan": "yatakta uyuyan/horlayan kişi", "nefes_grafik": "uykuda nefesin durduğunu gösteren grafik",
     "hava_yolu": "açık ve daralmış hava yolu karşılaştırması", "burun_profil": "yan yüz ve burun profili",
     "septum": "düz ve eğri septum karşılaştırması", "kalp": "kalp ve nabız (kalp-damar sağlığı)",
