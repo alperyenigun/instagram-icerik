@@ -113,6 +113,94 @@
       "Hipertiroidi (zehirli guatr) ve cerrahi",
       "Boyunda ele gelen kitle: ne zaman hekime",
       "Tiroid ameliyatı sonrası iyileşme süreci"
+    ],
+    "sinuzit": [
+      "Akut ve kronik sinüzit farkı",
+      "Sinüzitte antibiyotik ne zaman gerekir",
+      "Kronik sinüzit belirtileri",
+      "Endoskopik sinüs cerrahisi nedir",
+      "Nazal polip nedir",
+      "Sinüzit ve baş ağrısı ilişkisi",
+      "Sinüs ameliyatı sonrası iyileşme",
+      "Burun yıkama nasıl yapılır",
+      "Çocuklarda sinüzit",
+      "Koku kaybı ve sinüs hastalıkları"
+    ],
+    "ses": [
+      "Ses kısıklığı ne zaman önemlidir",
+      "Ses teli nodülü nedir",
+      "Ses teli polipi ve tedavisi",
+      "Öğretmenlerde ses sağlığı",
+      "Reflü ve ses kısıklığı",
+      "Sigara ve ses telleri",
+      "Ses dinlendirme ve ses hijyeni",
+      "Ses teli ameliyatı sonrası dikkat edilecekler",
+      "Ses telinde kist",
+      "Çocuklarda ses kısıklığı"
+    ],
+    "vertigo": [
+      "Baş dönmesi ile vertigo farkı",
+      "Kristal oynaması (BPPV) nedir",
+      "Meniere hastalığı",
+      "Vestibüler nörit",
+      "Baş dönmesinde ne zaman acile gidilmeli",
+      "Vertigo ve iç kulak ilişkisi",
+      "Pozisyon manevraları nasıl yapılır",
+      "Baş dönmesinde denge egzersizleri"
+    ],
+    "revizyon_rinoplasti": [
+      "Revizyon rinoplasti nedir",
+      "Revizyon için ne kadar beklemek gerekir",
+      "Revizyonda kıkırdak greftleri",
+      "Kaburga kıkırdağı kullanımı",
+      "Eyer burun deformitesi",
+      "Revizyon sonrası nefes sorunları",
+      "Revizyonda kalın ve ince cilt",
+      "Revizyon sonrası iyileşme süreci"
+    ],
+    "alerjik_rinit": [
+      "Alerjik rinit nedir",
+      "Bahar alerjisi ve polen",
+      "Ev tozu akarı alerjisi",
+      "Alerji ile soğuk algınlığı farkı",
+      "Burun spreylerinin doğru kullanımı",
+      "Alerji testleri",
+      "Alerji aşısı (immünoterapi)",
+      "Alerjik rinit ve astım ilişkisi",
+      "Alerjik rinitte konka büyümesi",
+      "Çocuklarda alerjik rinit"
+    ],
+    "boyun_kitle": [
+      "Boyunda şişlik: ne zaman önemlidir",
+      "Lenf bezi büyümesi",
+      "Tükürük bezi taşları",
+      "Parotis bezi tümörleri",
+      "Kulak önünde şişlik",
+      "Boyunda doğuştan kistler",
+      "Boyun kitlesinde ince iğne biyopsisi",
+      "Ağız kuruluğu ve tükürük bezleri"
+    ],
+    "burun_kanamasi": [
+      "Burun kanamasında doğru ilk yardım",
+      "Burun kanaması neden olur",
+      "Çocuklarda burun kanaması",
+      "Tekrarlayan burun kanaması",
+      "Tansiyon ve burun kanaması",
+      "Kan sulandırıcı kullananlarda burun kanaması",
+      "Burun kanaması ne zaman acildir",
+      "Kuru hava ve burun kanaması"
+    ],
+    "cocuk_kbb": [
+      "Çocuklarda horlama ve geniz eti",
+      "Çocuklarda kulakta sıvı",
+      "Çocuklarda sık boğaz enfeksiyonu",
+      "Ağız açık uyuma",
+      "Çocuklarda kulak ağrısı",
+      "Çocuklarda burun tıkanıklığı",
+      "Çocuklarda işitme taraması",
+      "Çocuklarda yabancı cisim (burun ve kulak)",
+      "Dil bağı",
+      "Okul çağında işitme ve dikkat"
     ]
   },
   "renkler": {
@@ -150,6 +238,46 @@
       "arka": "#EAF4F2",
       "vurgu": "#2E8B7A",
       "yazi": "#16332E"
+    },
+    "sinuzit": {
+      "arka": "#F1F5FA",
+      "vurgu": "#3A6EA5",
+      "yazi": "#1B2A3A"
+    },
+    "ses": {
+      "arka": "#FBF3EC",
+      "vurgu": "#C0623B",
+      "yazi": "#3A2218"
+    },
+    "vertigo": {
+      "arka": "#F3F0FA",
+      "vurgu": "#6A55A8",
+      "yazi": "#241C3A"
+    },
+    "revizyon_rinoplasti": {
+      "arka": "#FAF4EE",
+      "vurgu": "#9C6B3E",
+      "yazi": "#2E2116"
+    },
+    "alerjik_rinit": {
+      "arka": "#EFF7EE",
+      "vurgu": "#4E8A45",
+      "yazi": "#1C2E1A"
+    },
+    "boyun_kitle": {
+      "arka": "#EEF3F5",
+      "vurgu": "#3E7486",
+      "yazi": "#17292F"
+    },
+    "burun_kanamasi": {
+      "arka": "#FBEFEF",
+      "vurgu": "#B23A3A",
+      "yazi": "#3A1717"
+    },
+    "cocuk_kbb": {
+      "arka": "#FFF7E8",
+      "vurgu": "#D8901E",
+      "yazi": "#3A2A10"
     }
   },
   "yasakli_ifadeler": [
@@ -200,6 +328,14 @@
     "tiroid",
     "horlama",
     "bademcik_genizeti",
-    "robotik_dil_koku"
+    "robotik_dil_koku",
+    "sinuzit",
+    "ses",
+    "vertigo",
+    "revizyon_rinoplasti",
+    "alerjik_rinit",
+    "boyun_kitle",
+    "burun_kanamasi",
+    "cocuk_kbb"
   ]
 }

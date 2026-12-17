@@ -26,7 +26,8 @@ IG_ID = "17841401517817152"
 KONU_ADI = {"rinoplasti": "Rinoplasti", "uyku_apnesi": "Uyku Apnesi", "horlama": "Horlama",
             "kulak": "Kulak Cerrahisi", "bademcik_genizeti": "Bademcik ve Geniz Eti",
             "robotik_dil_koku": "Robotik Dil Kökü Cerrahisi",
-            "tiroid": "Tiroid Cerrahisi"}
+            "tiroid": "Tiroid Cerrahisi",
+            "sinuzit": "Sinüzit ve Sinüs Cerrahisi", "ses": "Ses ve Ses Telleri", "vertigo": "Baş Dönmesi ve Vertigo", "revizyon_rinoplasti": "Revizyon Rinoplasti", "alerjik_rinit": "Alerjik Rinit", "boyun_kitle": "Boyun Kitleleri ve Tükürük Bezleri", "burun_kanamasi": "Burun Kanaması", "cocuk_kbb": "Çocuklarda KBB"}
 
 
 # ---------------------------------------------------------------- yardımcılar
