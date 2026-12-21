@@ -1,0 +1,70 @@
+{
+  "kategori": "tiroid",
+  "alt_konu": "Tiroid nodülü nedir, ne zaman önemlidir",
+  "kapak_baslik": "Tiroidinizde nodül mü bulundu?",
+  "kapak_alt": "Çoğu iyi huyludur; önemli olan doğru değerlendirmedir",
+  "kapak_gorsel": "tiroid",
+  "sayfalar": [
+    {
+      "baslik": "Tiroid nodülü nedir?",
+      "maddeler": [
+        "Boynun önündeki kelebek biçimli tiroid bezinde oluşan yumru veya kitledir",
+        "Katı, sıvı dolu (kist) ya da ikisinin karışımı olabilir",
+        "Çok sık görülür ve büyük çoğunluğu iyi huyludur"
+      ],
+      "gorsel": "tiroid"
+    },
+    {
+      "baslik": "Kimlerde daha sık görülür?",
+      "maddeler": [
+        "Kadınlarda ve yaş ilerledikçe daha sık rastlanır",
+        "İyot eksikliği ve ailede tiroid hastalığı öyküsü etkili olabilir",
+        "Çocuklukta boyna ışın tedavisi almak riski artırır"
+      ],
+      "gorsel": null
+    },
+    {
+      "baslik": "Belirtileri nelerdir?",
+      "maddeler": [
+        "Çoğu belirti vermez, başka bir tetkikte tesadüfen bulunur",
+        "Büyük nodüller boyunda şişlik, yutkunma güçlüğü yapabilir",
+        "Bazıları fazla hormon üretip çarpıntı ve kilo kaybına yol açar"
+      ],
+      "gorsel": "kalp"
+    },
+    {
+      "baslik": "Tanı ve tedavi",
+      "maddeler": [
+        "Kan testi (TSH) ve boyun ultrasonu ile değerlendirilir",
+        "Gerekirse ince iğne biyopsisiyle hücre yapısına bakılır",
+        "Seçenekler: düzenli takip, ilaç, radyoaktif iyot veya cerrahi"
+      ],
+      "gorsel": "tiroid"
+    },
+    {
+      "baslik": "Ne zaman hekime başvurmalı?",
+      "maddeler": [
+        "Boyunda fark edilen ya da büyüyen bir şişlikte",
+        "Geçmeyen ses kısıklığı, yutma veya nefes güçlüğünde",
+        "Ailede tiroid kanseri ya da boyna ışın öyküsü varsa"
+      ],
+      "gorsel": null
+    }
+  ],
+  "aciklama": "Tiroid ultrasonunda \"nodül var\" cümlesini duymak çoğu kişiyi tedirgin eder. Oysa tiroid nodülleri oldukça sık görülür ve büyük çoğunluğu iyi huyludur. 🦋\n\nTiroid bezi, boynun ön kısmında, soluk borusunun önünde yer alan kelebek biçimli bir bezdir. Vücudun enerji kullanımını düzenleyen hormonları üretir. Nodül ise bu bezin içinde gelişen yumru veya kitledir; katı, sıvı dolu (kist) ya da karışık yapıda olabilir.\n\nNodüller kadınlarda ve ilerleyen yaşlarda daha sık görülür. İyot eksikliği, ailede tiroid hastalığı bulunması ve çocukluk döneminde boyun bölgesine ışın tedavisi almak, nodül gelişimiyle ilişkili etkenler arasındadır.\n\nÇoğu nodül hiçbir belirti vermez ve başka bir nedenle yapılan bir tetkikte tesadüfen fark edilir. Büyüyen nodüller boyunda görünür şişliğe, yutkunmada ya da nefes almada zorluğa yol açabilir. Bazı nodüller ise fazla hormon üreterek çarpıntı, terleme ve kilo kaybı gibi şikâyetlere neden olabilir.\n\nDeğerlendirmede kan testleri (özellikle TSH) ve boyun ultrasonu temel adımlardır. Ultrasonda nodülün boyutu ve yapısal özellikleri incelenir; gerekli görülürse ince iğne aspirasyon biyopsisi ile hücre yapısına bakılır. Bulgulara göre düzenli ultrason takibi, ilaç tedavisi, radyoaktif iyot ya da cerrahi gibi seçenekler gündeme gelebilir. Hangi yolun uygun olduğuna, kişinin durumunu değerlendiren hekim karar verir.\n\nBoyunda fark ettiğiniz ya da büyüyen bir şişlik, geçmeyen ses kısıklığı, yutma veya nefes alma güçlüğü varsa ya da ailenizde tiroid kanseri öyküsü bulunuyorsa bir kulak burun boğaz veya endokrinoloji uzmanına başvurmanız yerinde olur. 🩺\n\nBu paylaşım genel bilgilendirme amaçlıdır; tanı ve tedavi için hekiminize danışın.",
+  "etiketler": [
+    "#tiroid",
+    "#tiroidnodülü",
+    "#guatr",
+    "#troid",
+    "#boyunşişliği",
+    "#kulakburunboğaz",
+    "#kbb",
+    "#endokrinoloji",
+    "#tiroidultrasonu",
+    "#sağlık",
+    "#sağlıklıyaşam",
+    "#bilgilendirme",
+    "#halksağlığı"
+  ]
+}
