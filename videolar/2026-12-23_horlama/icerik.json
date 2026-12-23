@@ -1,0 +1,71 @@
+{
+  "kategori": "horlama",
+  "alt_konu": "Horlayan eşin uykusu: ailece uyku sağlığı",
+  "kapak_baslik": "Eşinizin horlaması uykunuzu mu bölüyor?",
+  "kapak_alt": "Horlama yalnızca horlayanı değil, aynı odada uyuyanı da etkiler",
+  "kapak_gorsel": "horlayan_hasta",
+  "sayfalar": [
+    {
+      "baslik": "Horlama ailece bir uyku konusu",
+      "maddeler": [
+        "Horlama, uykuda daralan hava yolunda yumuşak dokuların titreşimiyle oluşan sestir.",
+        "Ses yalnızca horlayanı değil, aynı odada uyuyan eşin uykusunu da bölebilir.",
+        "Bu yüzden horlama, ailenin uyku sağlığını ilgilendiren bir konudur."
+      ],
+      "gorsel": "uyuyan"
+    },
+    {
+      "baslik": "Neden olur, kimleri etkiler?",
+      "maddeler": [
+        "Burun tıkanıklığı, büyük bademcik, geniş dil kökü ve gevşek damak rol oynayabilir.",
+        "Kilo artışı, sırtüstü yatma, alkol ve sigara horlamayı artırabilir.",
+        "Eşler sık uyanma, yorgun uyanma ve ayrı odada uyuma ihtiyacı yaşayabilir."
+      ],
+      "gorsel": "hava_yolu"
+    },
+    {
+      "baslik": "Dikkat edilecek belirtiler",
+      "maddeler": [
+        "Her gece olan, yüksek ve düzensiz horlama",
+        "Eşin fark ettiği nefes durmaları, ardından boğulur gibi uyanma",
+        "Gündüz uyuklama, sabah baş ağrısı, dikkat ve odaklanma güçlüğü"
+      ],
+      "gorsel": "nefes_grafik"
+    },
+    {
+      "baslik": "Tanı ve tedavi seçenekleri",
+      "maddeler": [
+        "KBB muayenesinde burun, damak, bademcik ve dil kökü değerlendirilir.",
+        "Gerekirse uyku testi ile uyku apnesi olup olmadığı araştırılır.",
+        "Tedavi nedene göre değişir: yaşam düzenlemesi, cihaz ya da cerrahi olabilir."
+      ],
+      "gorsel": "uyku_testi"
+    },
+    {
+      "baslik": "Ne zaman hekime başvurmalı?",
+      "maddeler": [
+        "Eşiniz uykuda nefesinizin durduğunu fark ediyorsa",
+        "Horlama düzenli hale geldiyse ve gündüz yorgunluk eşlik ediyorsa",
+        "Horlama ailenizin uyku düzenini belirgin şekilde bozuyorsa"
+      ],
+      "gorsel": null
+    }
+  ],
+  "aciklama": "Horlama sadece horlayan kişinin değil, yanında uyuyanın da sorunu olabilir. 😴\n\nHorlama, uyku sırasında gevşeyen boğaz dokularının daralan hava yolunda titreşmesiyle ortaya çıkan bir sestir. Burun tıkanıklığı, büyümüş bademcikler, geniş dil kökü, uzun ve gevşek yumuşak damak, kilo artışı, sırtüstü yatma, akşam alınan alkol ve sigara horlamayı kolaylaştırabilir.\n\nAynı odada uyuyan eş için düzenli horlama; sık uyanma, derin uykuya geçememe ve sabah yorgun kalkma anlamına gelebilir. Bazı çiftler bu yüzden ayrı odalarda uyumak zorunda kalır. Uzun süren uykusuzluk, eşin de gün içindeki enerjisini, dikkatini ve ruh halini etkileyebilir.\n\nÖnemli bir nokta: Horlayan kişinin uykudaki nefes durmalarını çoğu zaman ilk fark eden eşidir. Yüksek ve düzensiz horlama, nefesin bir süre kesilip ardından boğulur gibi bir sesle geri gelmesi, gündüz aşırı uyuklama ve sabah baş ağrısı, tıkayıcı uyku apnesinin belirtileri olabilir. Uyku apnesi tedavi edilmediğinde kalp-damar sağlığını da etkileyebilir. 🫀\n\nKulak Burun Boğaz muayenesinde burun, damak, bademcikler ve dil kökü değerlendirilir. Gerektiğinde uyku testi yapılarak horlamanın basit horlama mı yoksa uyku apnesi mi olduğu ayırt edilir. Tedavi nedene göre planlanır; kilo kontrolü, yan yatma ve alkolden kaçınma gibi yaşam düzenlemeleri, pozitif basınçlı hava cihazı ya da uygun hastalarda cerrahi seçenekler değerlendirilebilir.\n\nEşiniz uykuda nefesinizin durduğunu söylüyorsa ya da horlama ailenizin uyku düzenini bozuyorsa bir Kulak Burun Boğaz hekimine başvurmanız yerinde olur. İyi uyku, ailece sağlığın bir parçasıdır. 🌙",
+  "etiketler": [
+    "#horlama",
+    "#uykuapnesi",
+    "#uykusağlığı",
+    "#uyku",
+    "#sağlıklıuyku",
+    "#kulakburunboğaz",
+    "#kbb",
+    "#horlamatedavisi",
+    "#uykubozukluğu",
+    "#buruntıkanıklığı",
+    "#sağlık",
+    "#aile",
+    "#sağlıklıyaşam",
+    "#uykukalitesi"
+  ]
+}
