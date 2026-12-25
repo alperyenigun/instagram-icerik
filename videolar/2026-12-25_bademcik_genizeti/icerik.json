@@ -1,0 +1,71 @@
+{
+  "kategori": "bademcik_genizeti",
+  "alt_konu": "Çocuklarda ağız açık uyuma ve geniz eti",
+  "kapak_baslik": "Çocuğunuz ağzı açık mı uyuyor?",
+  "kapak_alt": "Geniz eti büyümesi hakkında bilmeniz gerekenler",
+  "kapak_gorsel": "uyuyan_hasta",
+  "sayfalar": [
+    {
+      "baslik": "Geniz eti nedir?",
+      "maddeler": [
+        "Burnun arka kısmında, genizde yer alan lenf dokusudur.",
+        "Vücudun mikroplara karşı savunmasında görev alır.",
+        "Çocuklukta büyüyebilir, genellikle ergenlikte küçülür."
+      ],
+      "gorsel": null
+    },
+    {
+      "baslik": "Neden büyür, kimleri etkiler?",
+      "maddeler": [
+        "Sık geçirilen üst solunum yolu enfeksiyonları büyümeye yol açabilir.",
+        "Alerji de geniz etinin büyümesine katkıda bulunabilir.",
+        "En sık okul öncesi ve ilkokul çağındaki çocuklarda görülür."
+      ],
+      "gorsel": "hava_yolu"
+    },
+    {
+      "baslik": "Hangi belirtilere dikkat edilmeli?",
+      "maddeler": [
+        "Uykuda ağız açık nefes alma ve horlama",
+        "Uykuda nefes durması, huzursuz uyku, gündüz yorgunluk",
+        "Sürekli burun tıkanıklığı, genizden konuşma, sık orta kulak sorunları"
+      ],
+      "gorsel": "horlayan_hasta"
+    },
+    {
+      "baslik": "Tanı ve tedavi",
+      "maddeler": [
+        "Tanı muayene ve gerekirse ince kamerayla burun endoskopisiyle konur.",
+        "Hafif durumlarda burun spreyi gibi ilaç tedavileri denenebilir.",
+        "Belirgin yakınmalarda geniz eti ameliyatı bir seçenek olabilir."
+      ],
+      "gorsel": null
+    },
+    {
+      "baslik": "Ne zaman hekime başvurmalı?",
+      "maddeler": [
+        "Horlama ve ağız açık uyuma haftalarca sürüyorsa",
+        "Uykuda nefes duraklamaları fark ediyorsanız",
+        "İşitme azlığı, sık kulak iltihabı ya da dikkat sorunu varsa"
+      ],
+      "gorsel": null
+    }
+  ],
+  "aciklama": "Çocuğunuz geceleri ağzı açık uyuyor ve horluyorsa, bunun nedeni geniz eti büyümesi olabilir. 👶\n\nGeniz eti, burnun arka kısmında yer alan ve vücudun mikroplara karşı savunmasında görev yapan bir lenf dokusudur. Çocukluk döneminde büyüyebilir, çoğu zaman ergenlik çağına doğru kendiliğinden küçülür. Ancak bazı çocuklarda burun yolunu tıkayacak kadar büyüyerek yakınmalara neden olur.\n\nSık geçirilen soğuk algınlığı ve üst solunum yolu enfeksiyonları ile alerji, geniz etinin büyümesine katkıda bulunabilir. En sık okul öncesi ve ilkokul çağındaki çocuklarda karşılaşılır.\n\nDikkat edilmesi gereken belirtiler şunlardır: uykuda ağız açık nefes alma, horlama, nefes duraklamaları, huzursuz uyku, sabah yorgun uyanma, sürekli burun tıkanıklığı ve genizden konuşma. Geniz eti, kulakla genzi birleştiren kanalın ağzını da etkileyebildiği için orta kulakta sıvı birikmesi ve buna bağlı işitme azlığı görülebilir. 👂\n\nTanı, kulak burun boğaz muayenesiyle konur. Gerekirse ince bir kamerayla burun içine bakılır (endoskopi). Hafif durumlarda burun spreyi gibi ilaç tedavileri denenebilir. Yakınmaları belirgin olan ya da uyku ve işitmesi etkilenen çocuklarda geniz eti ameliyatı bir seçenek olarak değerlendirilebilir. Hangi yolun uygun olduğuna, muayene sonrası hekiminizle birlikte karar verilir.\n\nÇocuğunuzda horlama ve ağız açık uyuma haftalarca sürüyorsa, uykuda nefes duraklamaları fark ediyorsanız ya da işitme ve dikkat sorunları varsa bir kulak burun boğaz hekimine başvurmanız önerilir. 🩺",
+  "etiketler": [
+    "#genizeti",
+    "#adenoid",
+    "#çocuksağlığı",
+    "#horlama",
+    "#ağızaçıkuyuma",
+    "#kulakburunboğaz",
+    "#kbb",
+    "#uykuapnesi",
+    "#çocuklardahorlama",
+    "#buruntıkanıklığı",
+    "#ortakulakiltihabı",
+    "#sağlıklıuyku",
+    "#ebeveyn",
+    "#sağlıkbilgisi"
+  ]
+}
