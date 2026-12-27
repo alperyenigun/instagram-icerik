@@ -1,0 +1,70 @@
+{
+  "kategori": "robotik_dil_koku",
+  "alt_konu": "Çok seviyeli uyku apnesi cerrahisi",
+  "kapak_baslik": "Uyku apneniz çok seviyeli olabilir mi?",
+  "kapak_alt": "Çok seviyeli uyku apnesi cerrahisini sade bir dille anlatıyoruz",
+  "kapak_gorsel": "horlayan_hasta",
+  "sayfalar": [
+    {
+      "baslik": "Çok seviyeli cerrahi nedir?",
+      "maddeler": [
+        "Uyku apnesinde hava yolu tek bir noktada değil, birkaç yerde daralabilir.",
+        "Burun, yumuşak damak, bademcikler ve dil kökü bu bölgeler arasındadır.",
+        "Çok seviyeli cerrahi, birden fazla daralma bölgesinin birlikte ele alınmasıdır."
+      ],
+      "gorsel": null
+    },
+    {
+      "baslik": "Kimleri ilgilendirir?",
+      "maddeler": [
+        "Orta veya ağır uyku apnesi tanısı almış yetişkinler",
+        "Pozitif basınç cihazını kullanamayan ya da tolere edemeyen kişiler",
+        "Muayenede birden çok bölgede daralma saptananlar"
+      ],
+      "gorsel": "dil_koku"
+    },
+    {
+      "baslik": "Hangi belirtilerle gelir?",
+      "maddeler": [
+        "Yüksek sesli, düzensiz horlama ve uykuda nefes durmaları",
+        "Sabah yorgun uyanma, gün içinde uyuklama, baş ağrısı",
+        "Dikkat dağınıklığı; tansiyon ve kalp ritmiyle ilgili sorunlar"
+      ],
+      "gorsel": "nefes_grafik"
+    },
+    {
+      "baslik": "Tanı ve tedavi nasıl planlanır?",
+      "maddeler": [
+        "Uyku testi (polisomnografi) apnenin varlığını ve şiddetini gösterir.",
+        "Uyku endoskopisi, uyurken daralmanın nerede olduğunu görmeye yardım eder.",
+        "Cerrahi aynı seansta ya da aşamalı yapılabilir; plan kişiye göre değişir."
+      ],
+      "gorsel": null
+    },
+    {
+      "baslik": "Ne zaman hekime başvurmalı?",
+      "maddeler": [
+        "Horlamanıza nefes durmaları eşlik ediyorsa",
+        "Yeterli uykuya rağmen gün içinde sürekli uykunuz geliyorsa",
+        "Cihaz tedavisine uyum sağlayamıyorsanız bir KBB uzmanına danışın."
+      ],
+      "gorsel": null
+    }
+  ],
+  "aciklama": "Uyku apnesi her zaman tek bir noktadan kaynaklanmaz; hava yolu birkaç farklı yerde aynı anda daralabilir. 😴\n\nUykuda kaslar gevşediğinde burun, yumuşak damak, bademcikler, dil kökü ve gırtlak kapağı çevresi hava akımını kısıtlayabilir. Bu bölgelerden birden fazlası tıkanıklığa katkı veriyorsa, yalnızca birine yönelik bir girişim yetersiz kalabilir. Çok seviyeli cerrahi, bu daralma noktalarının birlikte değerlendirilip ele alınması anlamına gelir.\n\nUyku apnesinde ilk basamak çoğu zaman pozitif hava basıncı veren maske cihazıdır. Cihazı düzenli kullanamayan ya da tolere edemeyen, muayenede birden çok bölgede daralma saptanan orta-ağır uyku apnesi hastalarında cerrahi seçenekler gündeme gelebilir. Kilo kontrolü, yatış pozisyonu ve ağız içi apareyler de değerlendirilen diğer yöntemler arasındadır.\n\n🔍 Doğru planlama için önce uyku testi (polisomnografi) ile apnenin şiddeti ölçülür. Ardından KBB muayenesi ve gerekirse ilaçla sağlanan kısa bir uyku sırasında yapılan endoskopi ile daralmanın tam olarak nerede olduğu gözlenir. Cerrahi; burun, damak ve dil kökü gibi bölgelere aynı seansta ya da aşamalı olarak uygulanabilir.\n\nHer cerrahi gibi bu girişimlerin de olası riskleri ve iyileşme süreci vardır; beklenen fayda kişiden kişiye değişir. Tedaviden sonra kontrol uyku testi, sonucu değerlendirmek için önemlidir.\n\n💡 Horlamanıza nefes durmaları eşlik ediyorsa ya da gün içinde sürekli uykunuz geliyorsa bir KBB uzmanına danışmanızı öneririz. Size uygun yaklaşım, ayrıntılı değerlendirme sonrasında hekiminizle birlikte belirlenir.",
+  "etiketler": [
+    "#uykuapnesi",
+    "#horlama",
+    "#uykusağlığı",
+    "#obstrüktifuykuapnesi",
+    "#kulakburunboğaz",
+    "#kbb",
+    "#uykutesti",
+    "#havayolu",
+    "#dilkökü",
+    "#sağlıklıuyku",
+    "#nefes",
+    "#uykubozukluğu",
+    "#sağlıkbilgisi"
+  ]
+}
