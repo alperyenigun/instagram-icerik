@@ -1,0 +1,76 @@
+{
+  "kategori": "uyku_apnesi",
+  "alt_konu": "Uyku apnesi nedir, belirtileri nelerdir",
+  "sira_disi": true,
+  "kapak_baslik": "Uykunuzda nefesiniz duruyor mu?",
+  "kapak_alt": "Obstrüktif uyku apnesi: belirtiler, tanı ve tedavi",
+  "kapak_gorsel": "uyuyan",
+  "kapak_anlatim": "Her gece horluyor, sabah yorgun mu uyanıyorsunuz? Bunun nedeni uyku apnesi olabilir.",
+  "sayfalar": [
+    {
+      "baslik": "Uyku apnesi nedir?",
+      "maddeler": [
+        "Uykuda üst hava yolu tekrar tekrar daralır ya da kapanır.",
+        "Bu sırada nefes kısa süreliğine durur veya azalır.",
+        "Kişi çoğu zaman fark etmez; ilk fark eden yanındaki kişidir."
+      ],
+      "gorsel": "nefes_grafik",
+      "anlatim": "Obstrüktif uyku apnesinde uyku sırasında hava yolu daralır ve nefes kısa süreliğine duraksar."
+    },
+    {
+      "baslik": "Neden olur, kimleri ilgilendirir?",
+      "maddeler": [
+        "Uykuda boğaz kasları gevşer, hava yolu daralabilir.",
+        "Burun tıkanıklığı, büyük bademcik ya da dil kökü etkili olabilir.",
+        "Fazla kilo ve ileri yaş zemin hazırlayabilir."
+      ],
+      "gorsel": "hava_yolu",
+      "anlatim": "Uykuda kaslar gevşer. Burun, bademcik ya da dil kökü gibi bölgeler hava yolunu daraltabilir."
+    },
+    {
+      "baslik": "Hangi belirtilere dikkat?",
+      "maddeler": [
+        "Yüksek sesli, düzenli horlama",
+        "Gündüz uyuklama ve dinlenmeden uyanma",
+        "Dikkat dağınıklığı ve odaklanma güçlüğü"
+      ],
+      "gorsel": null,
+      "anlatim": "Horlama, gündüz uyuklama ve dikkat dağınıklığı en sık görülen belirtiler arasında."
+    },
+    {
+      "baslik": "Tanı ve tedavi nasıl planlanır?",
+      "maddeler": [
+        "Önce yakınmalar dinlenir, KBB muayenesi yapılır.",
+        "Uyku testiyle nefes, oksijen düzeyi ve uyku düzeni ölçülür.",
+        "Tedavi, apnenin derecesine ve daralmanın yerine göre belirlenir."
+      ],
+      "gorsel": "uyku_testi",
+      "anlatim": "Tanıda muayene ve uyku testi birlikte değerlendirilir. Tedavi her kişi için ayrı planlanır."
+    },
+    {
+      "baslik": "Ne zaman hekime başvurmalı?",
+      "maddeler": [
+        "Horlamanız ve gündüz uyuklamanız sürüyorsa",
+        "Yakınlarınız uykuda nefesinizin durduğunu fark ettiyse",
+        "Yorgunluk iş, okul ya da araç kullanmayı etkiliyorsa"
+      ],
+      "gorsel": null,
+      "anlatim": "Erken tanı yaşam kalitesini korur. Bu belirtiler sizde varsa bir hekime başvurun."
+    }
+  ],
+  "aciklama": "Her gece horluyor, sabahları yorgun uyanıyorsanız bunun nedeni uyku apnesi olabilir. 😴\n\nObstrüktif uyku apnesi, uyku sırasında üst hava yolunun tekrar tekrar daralması ya da kapanmasıyla nefesin kısa süreliğine durması veya azalmasıdır. Kişi bunu çoğu zaman fark etmez; durumu ilk fark eden genellikle yanında uyuyan kişi olur.\n\nUykuda boğaz kasları gevşer. Burun tıkanıklığı, büyük bademcikler ya da dil kökü gibi yapılar hava yolunu daraltabilir. Fazla kilo ve ileri yaş da zemin hazırlayan etkenler arasındadır.\n\nEn sık belirtiler yüksek sesli horlama, gündüz uyuklama, dinlenmeden uyanma ve dikkat dağınıklığıdır. Yeterince uyuduğunu düşünen biri bile gün içinde kendini yorgun hissedebilir. 🌙\n\nTanıda önce yakınmalar dinlenir ve kulak burun boğaz muayenesi yapılır. Ardından uyku testiyle uyku sırasında nefes, oksijen düzeyi ve uyku düzeni değerlendirilir. Tedavi tek tip değildir; apnenin derecesine ve hava yolundaki daralmanın yerine göre kişiye özel planlanır. 🩺\n\nErken tanı, hem gece uykusunun hem de gün içindeki yaşam kalitesinin korunmasına yardımcı olur. Horlama ve gündüz uyuklama yakınmanız sürüyorsa bunu bir hekimle konuşmanız yararlı olur.",
+  "etiketler": [
+    "#uykuapnesi",
+    "#horlama",
+    "#obstrüktifuykuapnesi",
+    "#uykusağlığı",
+    "#uykutesti",
+    "#gündüzuyuklama",
+    "#kulakburunboğaz",
+    "#kbb",
+    "#sağlıklıuyku",
+    "#halksağlığı",
+    "#nefes",
+    "#uykukalitesi"
+  ]
+}
