@@ -46,10 +46,18 @@ def siradaki_kategori():
     """Konu videoları sabit sırayla döner: son paylaşılan konu videosunun kategorisinden sonraki."""
     sira = P.AYAR.get("konu_sirasi") or list(P.AYAR["konular"])
     g = [x for x in P.gecmis_oku() if x.get("durum") in ("paylasildi", "atlandi") and x.get("kaynak") == "bulut"
-         and x.get("kategori") in sira]
+         and x.get("kategori") in sira and not x.get("sira_disi")]
     if not g:
         return sira[0]
     return sira[(sira.index(g[-1]["kategori"]) + 1) % len(sira)]
+
+
+def sabit_video():
+    """bekleyenler.json'da "tarih" alanı olan ve günü gelmiş video: konu sırasını beklemeden paylaşılır."""
+    f = KOK / "bekleyenler.json"
+    q = json.loads(f.read_text(encoding="utf-8")) if f.exists() else []
+    q = sorted((x for x in q if x.get("tarih") and x["tarih"] <= bugun().isoformat()), key=lambda x: x["tarih"])
+    return q[0] if q else None
 
 
 def durum():
@@ -58,7 +66,10 @@ def durum():
     paylasildi = any(k.get("tarih") == tarih and k.get("durum") == "paylasildi" for k in g)
     kategori = siradaki_kategori()
     alt_konu, son = P.alt_konu_sec(kategori)
+    sabit = sabit_video()
     print(json.dumps({
+        **({"sabit_video": sabit["ad"], "sabit_video_notu": "Kullanıcı bugün için bu hazır videoyu seçti: "
+            "hekim videosu adımını atla, `bulut.py sirada` çıktısındaki videoyu paylaş."} if sabit else {}),
         "tarih": tarih,
         "bugun_paylasildi": paylasildi,
         "kategori": kategori,
@@ -112,6 +123,8 @@ def _kayit(ad, **ek):
     klasor = VIDEOLAR / ad
     icerik = json.loads((klasor / "icerik.json").read_text(encoding="utf-8")) if (klasor / "icerik.json").exists() else {}
     kategori = ad.split("_", 1)[1]
+    if icerik.get("sira_disi"):      # tarihi elle seçilen video konu sırasını ilerletmez
+        ek["sira_disi"] = True
     P.gecmis_yaz(dict(tarih=ad[:10], kategori=kategori, alt_konu=icerik.get("alt_konu", ""),
                       baslik=icerik.get("kapak_baslik", ""), klasor=ad, kaynak="bulut", **ek))
 
@@ -127,7 +140,8 @@ if __name__ == "__main__":
     elif k[0] == "sirada":
         q = json.loads((KOK / "bekleyenler.json").read_text(encoding="utf-8")) if (KOK / "bekleyenler.json").exists() else []
         kat = siradaki_kategori()   # yalnız sıradaki konudan hazır video varsa onu kullan
-        q = [x for x in q if x["ad"].split("_", 1)[1] == kat]
+        sabit = sabit_video()       # günü gelmiş sabit tarihli video her şeyden önce gelir
+        q = [sabit] if sabit else [x for x in q if x["ad"].split("_", 1)[1] == kat and not x.get("tarih")]
         if not q:
             print(json.dumps({"bos": True}))
         else:

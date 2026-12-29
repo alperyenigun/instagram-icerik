@@ -44,3 +44,7 @@
 - Konu videoları artık haftanın gününe göre değil, sabit sırayla dönüyor (ayarlar.json `konu_sirasi`): rinoplasti → uyku apnesi → kulak → tiroid → horlama → bademcik/geniz eti → robotik dil kökü → sinüzit → ses → vertigo → revizyon rinoplasti → alerjik rinit → boyun kitleleri → burun kanaması → çocuklarda KBB → başa.
 - Bekleyen hazır videolar yalnız kendi konusunun sırası gelince paylaşılır; o konuda hazır video yoksa yeni içerik üretilir. Alt konular her konuda tekrarsız döner.
 - Yeni kategoriler: tiroid (12 alt konu, `tiroid` çizimi); ardından sinüzit, ses, vertigo, revizyon rinoplasti, alerjik rinit, boyun kitleleri, burun kanaması, çocuklarda KBB (sırayla, toplam 15 konu).
+
+## 29 Aralık 2026 — sabit tarihli video
+- `bekleyenler.json` öğesine "tarih" (YYYY-AA-GG) yazılırsa video o gün, konu sırasını beklemeden paylaşılır; icerik.json'daki "sira_disi": true sayesinde konu sırası ilerlemez.
+- "Atel çıktı, burnunuz neden hâlâ şiş?" videosu kullanıcı isteğiyle 1 Ocak 2027'ye sabitlendi.
