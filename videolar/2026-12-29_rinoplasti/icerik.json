@@ -1,0 +1,52 @@
+{
+  "kategori": "rinoplasti",
+  "alt_konu": "Atel çıktıktan sonra burun şişliği",
+  "kapak_baslik": "Atel çıktı, burnunuz neden hâlâ şiş?",
+  "kapak_alt": "Rinoplasti sonrası şişliğin 1. haftadan 1. yıla seyri",
+  "kapak_gorsel": "odem_sure",
+  "sayfalar": [
+    {
+      "baslik": "Buna ödem denir",
+      "maddeler": [
+        "Ameliyattan sonra dokuda sıvı toplanır",
+        "Burnun şekli bu sıvının altında kalır"
+      ]
+    },
+    {
+      "baslik": "Şişlik nasıl iner?",
+      "maddeler": [
+        "1. hafta: Atel çıktığında şişlik belirgindir",
+        "1. ay: Gözle görülür biçimde azalır",
+        "3. ay: Burun sırtı önce, burun ucu sonra iner",
+        "1. yıl: Son şekil bir yılı bulabilir, kalın ciltte daha uzun sürer"
+      ]
+    },
+    {
+      "baslik": "Sabahları neden daha şiş?",
+      "maddeler": [
+        "Gece yatarken yüzde sıvı birikir",
+        "Gün içinde ayaktayken biraz azalır"
+      ]
+    },
+    {
+      "baslik": "Bunlar varsa kontrolü beklemeyin",
+      "maddeler": [
+        "Artan ağrı ve kızarıklık",
+        "Ateş",
+        "Durmayan burun kanaması",
+        "Hızla büyüyen şişlik"
+      ]
+    }
+  ],
+  "aciklama": "Atel çıktığında burnunuzu şiş görmeniz beklenen bir durumdur. Ameliyattan sonra dokuda sıvı toplanır, buna ödem denir.\n\nŞişlik ilk ayda gözle görülür biçimde azalır. Burun sırtı önce, burun ucu sonra iner. Son şekil bir yılı bulabilir, kalın ciltte daha uzun sürebilir.\n\nSabahları daha şiş uyanabilirsiniz. Gün içinde biraz azalır.\n\nAğrınız ve kızarıklığınız artıyorsa, ateşiniz varsa, kanamanız durmuyorsa ya da şişlik hızla büyüyorsa kontrol gününü beklemeden hekiminizi arayın.\n\nİyileşme kişiden kişiye değişir.",
+  "etiketler": [
+    "#rinoplasti",
+    "#burunestetiği",
+    "#burunödemi",
+    "#burunameliyatı",
+    "#kalıncilt",
+    "#kulakburunboğaz",
+    "#iyileşmesüreci",
+    "#sağlıkbilgisi"
+  ]
+}
