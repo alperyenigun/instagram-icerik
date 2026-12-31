@@ -1,0 +1,69 @@
+{
+  "kategori": "sinuzit",
+  "alt_konu": "Burun yıkama nasıl yapılır",
+  "kapak_baslik": "Burnunuzu doğru yıkıyor musunuz?",
+  "kapak_alt": "Tuzlu su ile burun yıkamanın adımları ve dikkat edilecekler",
+  "kapak_gorsel": "burun_tikanik",
+  "sayfalar": [
+    {
+      "baslik": "Burun yıkama nedir?",
+      "maddeler": [
+        "Burun boşluğunun tuzlu su ile yıkanmasıdır",
+        "Mukusu, alerjenleri ve tozu temizlemeye yardımcı olur",
+        "Burnun nemlenmesini ve rahat nefes almayı destekler"
+      ],
+      "gorsel": "burun_tikanik"
+    },
+    {
+      "baslik": "Kimler için faydalı olabilir?",
+      "maddeler": [
+        "Kronik sinüzit ve tekrarlayan sinüs şikâyeti olanlar",
+        "Alerjik rinit nedeniyle burun akıntısı ve tıkanıklığı olanlar",
+        "Hekimin önerdiği durumlarda burun ameliyatı sonrası"
+      ],
+      "gorsel": null
+    },
+    {
+      "baslik": "Nasıl yapılır?",
+      "maddeler": [
+        "Lavabonun üzerine eğilin, başınızı hafifçe yana çevirin",
+        "Ağzınızdan nefes alarak suyu üstteki burun deliğine verin",
+        "Su diğer delikten çıksın; sonra yönü değiştirip tekrarlayın"
+      ],
+      "gorsel": "burun_profil"
+    },
+    {
+      "baslik": "Nelere dikkat etmeli?",
+      "maddeler": [
+        "Musluk suyunu doğrudan değil, kaynatılıp soğutulmuş su kullanın",
+        "Hazır serum ya da doğru oranda hazırlanmış tuzlu su tercih edin",
+        "Yıkama aparatını her kullanımdan sonra temizleyip kurutun"
+      ],
+      "gorsel": null
+    },
+    {
+      "baslik": "Ne zaman hekime başvurmalı?",
+      "maddeler": [
+        "Yıkamaya rağmen şikâyetler 10 günden uzun sürüyorsa",
+        "Yüzde şişlik, göz çevresinde kızarıklık ya da yüksek ateş varsa",
+        "Yıkama sırasında kulakta dolgunluk ya da ağrı oluyorsa"
+      ],
+      "gorsel": null
+    }
+  ],
+  "aciklama": "Burun yıkama basit görünür ama doğru yapıldığında burun ve sinüs sağlığına önemli katkı sağlayabilir. 💧\n\nBurun yıkama, burun boşluğunun tuzlu su (serum fizyolojik ya da benzeri bir çözelti) ile temizlenmesidir. Burundaki koyu mukusu, tozu, polenleri ve diğer alerjenleri uzaklaştırmaya, burun içini nemlendirmeye yardımcı olur. Kronik sinüzit, alerjik rinit ve sık burun tıkanıklığı yaşayanlarda tedavinin destekleyici bir parçası olarak sıklıkla önerilir.\n\nNasıl yapılır? Lavabonun üzerine öne doğru eğilin ve başınızı hafifçe yana çevirin. Ağzınızdan nefes alırken suyu üstte kalan burun deliğine yavaşça verin; su diğer burun deliğinden çıkacaktır. Ardından başınızı diğer yana çevirip işlemi tekrarlayın. Sonunda burnunuzu iki tarafı birden sıkmadan, nazikçe temizleyin. 👃\n\nDikkat edilmesi gerekenler: Musluk suyunu doğrudan kullanmayın; kaynatılıp ılıtılmış, steril ya da hazır serum kullanın. Suyun çok sıcak ya da çok soğuk olmamasına dikkat edin. Kullandığınız aparatı her seferinde yıkayıp kurutun ve başkalarıyla paylaşmayın. Burun tamamen tıkalıyken zorlamayın. Ameliyat sonrası dönemde yıkamanın ne zaman ve nasıl yapılacağını hekiminiz belirler.\n\nYıkamaya rağmen şikâyetleriniz uzun sürüyorsa, yüzde şişlik, göz çevresinde kızarıklık ya da yüksek ateş varsa ya da yıkama sırasında kulakta ağrı ve dolgunluk hissediyorsanız bir Kulak Burun Boğaz hekimine başvurun. 🩺",
+  "etiketler": [
+    "#burunyıkama",
+    "#sinüzit",
+    "#kroniksinüzit",
+    "#alerjikrinit",
+    "#buruntıkanıklığı",
+    "#serumfizyolojik",
+    "#burunsağlığı",
+    "#sinüs",
+    "#kulakburunboğaz",
+    "#kbb",
+    "#sağlıklıyaşam",
+    "#nefes"
+  ]
+}
